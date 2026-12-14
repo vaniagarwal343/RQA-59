@@ -399,6 +399,34 @@
    "decided_by": "user",
    "topic": "credits",
    "decision": "Serper and Firecrawl were topped up before the draw; every vendor's balance is checked before the pilot and the main run, and score_run refuses to score while any fetch failed for lack of credits (RQA-99 amendment 3, kept)"
+  },
+  {
+   "id": "D57",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "STOP 2",
+   "decision": "pilot settings approved by the owner without per-arm scores: all 10 arms as in config/apis.json, unchanged"
+  },
+  {
+   "id": "D58",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "empty results",
+   "decision": "a call that succeeds with no results (pilot: firecrawl_research 2/8 questions, HTTP 200 with data.web empty; valyu_academic 3/8, HTTP 206 'no_data_available') is a valid answer and scores 0 for that question; it is not a failure under D27 and is not re-run"
+  },
+  {
+   "id": "D59",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "judge prompt",
+   "decision": "support prompt kept as is (D26): in the pilot Claude said supported about 28% more often than Codex (1,917 vs 1,495 points; agreement 88.7%, kappa 0.74; quote match 95.8% and 96.2%)"
+  },
+  {
+   "id": "D60",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "freeze",
+   "decision": "protocol frozen 2026-12-14 before the main run; later changes go in AMENDMENTS.md"
   }
  ]
 }

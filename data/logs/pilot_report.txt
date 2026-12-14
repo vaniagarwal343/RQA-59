@@ -1,0 +1,465 @@
+## 1. Results and content per config (pilot, 8 questions)
+- exa: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 1512, results with no text 0
+- exa_research: calls ok 8/8 | results per call mean 9.9 (min 9, max 10) | text chars per result median 1359, results with no text 0
+- valyu: calls ok 8/8 | results per call mean 5.0 (min 5, max 5) | text chars per result median 15918, results with no text 0
+- valyu_academic: calls ok 8/8 | results per call mean 3.5 (min 0, max 5) | text chars per result median 6055, results with no text 0
+- parallel: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 971, results with no text 0
+- linkup: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 2025, results with no text 0
+- keenable: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 2170, results with no text 0
+- firecrawl: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 162, results with no text 0
+- firecrawl_research: calls ok 8/8 | results per call mean 7.5 (min 0, max 10) | text chars per result median 174, results with no text 0
+- perplexity: calls ok 8/8 | results per call mean 10.0 (min 10, max 10) | text chars per result median 1827, results with no text 0
+
+## 2. Blocklist check: 3 pilot questions with vs without exclusions
+- exa: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- exa_research: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- valyu: benchmark pages without exclusions 0, with 0 | result counts without [5, 5, 5], with [5, 5, 5]
+- valyu_academic: benchmark pages without exclusions 0, with 0 | result counts without [0, 5, 5], with [0, 5, 5]
+- parallel: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- linkup: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- keenable: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- firecrawl: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- firecrawl_research: benchmark pages without exclusions 0, with 0 | result counts without [10, 10, 10], with [10, 10, 10]
+- perplexity: benchmark pages without exclusions 0, with 0 | result counts without [10, 9, 10], with [10, 10, 10]
+
+## 3. Parallel with vs without exclusions (same 3 questions)
+- 174539434801879631-s13: 9/10 URLs in both lists, 5/10 at the same rank
+- 174539438647795995-s1: 10/10 URLs in both lists, 7/10 at the same rank
+- 174539439054077474-s9: 9/10 URLs in both lists, 7/10 at the same rank
+
+## 4. Request-shape notes from the pilot responses
+- valyu: no exclusions sent (decided); keenable: cylumn.com only (paths rejected with 400, tested 2026-12-11)
+
+## 5. Paper ids and merged copies
+- 687 results: id from URL 279, from meta tags 19, none (web page) 389; resolved in OpenAlex 295
+- duplicate copies collapsed within lists: 24
+  keenable openalex:W4395118035: https://arxiv.org/html/2209.11795 | https://arxiv.org/pdf/2209.11795v1
+  parallel openalex:W3108274592: https://arxiv.org/html/2012.00641v2 | https://arxiv.org/html/2012.00641v1
+  perplexity openalex:W4409242850: https://dl.acm.org/doi/10.1145/3728458 | https://arxiv.org/html/2305.06329v4
+  valyu_academic openalex:W2951062734: https://arxiv.org/abs/1807.10254 | https://arxiv.org/abs/1807.10254
+  exa openalex:W4361007119: https://pmc.ncbi.nlm.nih.gov/articles/PMC10145489/ | https://doi.org/10.3390/tropicalmed8040190
+  keenable openalex:W4361007119: https://pmc.ncbi.nlm.nih.gov/articles/PMC10145489 | https://doi.org/10.3390/tropicalmed8040190 | https://europepmc.org/article/MED/37104316
+  linkup openalex:W4361007119: https://pmc.ncbi.nlm.nih.gov/articles/PMC10145489/ | https://researchgate.net/publication/369573225_Association_between_Rhe
+  linkup openalex:W4417181864: https://pmc.ncbi.nlm.nih.gov/articles/PMC12728015 | https://www.frontiersin.org/journals/cellular-and-infection-microbiolo
+  parallel openalex:W4401842899: https://malariajournal.biomedcentral.com/articles/10.1186/s12936-024-0 | https://link.springer.com/article/10.1186/s12936-024-05081-z
+  perplexity openalex:W4361007119: https://pubmed.ncbi.nlm.nih.gov/37104316/ | https://pmc.ncbi.nlm.nih.gov/articles/PMC10145489/
+  valyu openalex:W4361007119: https://doi.org/10.3390/tropicalmed8040190 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10145489/ | https://pubmed.ncbi.nlm.nih.gov/PMC10145489 | https://pubmed.ncbi.nlm.nih.gov/PMC10145489
+  valyu_academic openalex:W4361007119: https://pubmed.ncbi.nlm.nih.gov/PMC10145489 | https://pubmed.ncbi.nlm.nih.gov/PMC10145489
+- same paper reached through different URLs across configs: 36 cases, e.g.
+  openalex:W2963713828: https://arxiv.org/pdf/1512.09272v2.pdf | https://doi.org/10.48550/arxiv.1512.09272
+  openalex:W2990443604: https://link.springer.com/article/10.1007/s13735-019-00183-w | https://link.springer.com/article/10.1007/s13735-019-00183-w
+  openalex:W4391462706: https://arxiv.org/html/2401.17592v2 | https://dl.acm.org/doi/10.1016/J.INFFUS.2024.102344
+  openalex:W1577117850: https://ar5iv.labs.arxiv.org/html/1412.6537 | https://arxiv.org/html/1412.6537 | https://doi.org/10.48550/arxiv.1412.6537
+  openalex:W4395118035: https://arxiv.org/html/2209.11795 | https://arxiv.org/pdf/2209.11795v1
+  openalex:W4409242850: https://arxiv.org/abs/2305.06329 | https://arxiv.org/html/2305.06329v4 | https://dl.acm.org/doi/10.1145/3728458
+
+## 6. Fetching (Serper)
+- 665 fetches, failed 45 (6.8%): {'http_404': 7, 'http_500': 19, 'too_little_text': 8, 'http_400': 11}
+- failure rate by config: exa 4/79, exa_research 6/79, valyu 2/36, valyu_academic 1/21, parallel 5/78, linkup 9/79, keenable 8/75, firecrawl 2/80, firecrawl_research 4/60, perplexity 4/78
+- Serper credits per page: mean 3.9
+
+## 7. Removals by reason (all configs pooled, then per config)
+- pooled: {'survey': 288, 'duplicate': 24}
+- exa: {'survey': 31, 'duplicate': 1}
+- exa_research: {'survey': 24}
+- valyu: {'survey': 17, 'duplicate': 4}
+- valyu_academic: {'survey': 5, 'duplicate': 7}
+- parallel: {'survey': 33, 'duplicate': 2}
+- linkup: {'survey': 51, 'duplicate': 2}
+- keenable: {'survey': 32, 'duplicate': 5}
+- firecrawl: {'survey': 50}
+- firecrawl_research: {'survey': 20, 'duplicate': 1}
+- perplexity: {'survey': 25, 'duplicate': 2}
+
+## 8. Survey filter: every dropped result
+- [exa] openalex_type, title_keyword, judge_summary | type=review | A survey of traditional and deep learning-based feature descriptors for high dimensional d | judge: Self-described survey covering over 330 papers on traditional and deep feature descriptors, datasets, and challenges.
+- [exa] openalex_type, title_keyword, judge_summary | type=review | Local feature matching using deep learning: A survey | judge: A survey that gives a comprehensive overview and categorization of existing deep learning methods for local feature matching.
+- [exa] title_keyword, judge_summary | type=None | A survey on novel applications of Deep Metric Learning | judge: Survey of existing work applying deep metric learning, built from literature retrieved from the Scopus database.
+- [exa_research] title_keyword, judge_summary | type=article | Image Matching from Handcrafted to Deep Features: A Survey | judge: A survey reviewing image matching methods, from handcrafted to deep features, with comparative experiments and future directions.
+- [exa_research] judge_summary | type=article | Feature detection and description for image matching: from hand-crafted design to deep lea | judge: Review paper covering feature detection and description, from hand-crafted methods to deep learning descriptors.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | Local feature matching using deep learning: A survey | judge: This is a survey that gives a broad overview of deep learning methods for local feature matching.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | A survey of traditional and deep learning-based feature descriptors for high dimensional d | judge: Self-described survey covering over 330 papers on traditional and deep feature descriptors, datasets, and challenges.
+- [firecrawl] judge_summary | type=None | 5E Model of Instruction - San Diego County Office of Education | judge: This is an educational web page that explains an existing instructional model. It does not report new research results.
+- [firecrawl] judge_summary | type=None | DAP: Teaching to Enhance Each Child’s Development and Learning | judge: NAEYC DAP guidance resource describing teaching practices; summarizes established knowledge rather than new results.
+- [firecrawl] judge_summary | type=None | Dif Instruction 6/4/02 12:17 PM Page 1 | judge: Practitioner handbook that synthesizes existing teaching knowledge and strategies for differentiated instruction; no new research results.
+- [firecrawl] openalex_type, judge_summary | type=review | Machine Learning: Algorithms, Real-World Applications and Research Directions | judge: Comprehensive overview of existing machine learning algorithms, their applications, and research directions; a survey paper.
+- [firecrawl] judge_summary | type=None | Using Bloom's Taxonomy to Write Effective Learning Objectives | judge: Tutorial web page explaining the existing Bloom's Taxonomy for writing learning objectives; it reports no new results.
+- [firecrawl] judge_summary | type=None | What is PBL? | judge: An explainer page defining Project Based Learning; it summarizes an established teaching method and reports no new results.
+- [firecrawl] judge_summary | type=None | Let's talk evidence – The case for combining inquiry-based and direct instruction | judge: Reviews existing studies on inquiry and direct instruction to argue for combining them; a synthesis of evidence.
+- [firecrawl] judge_summary | type=None | EDUCATOR’S PRACTICE GUIDE WHAT WORKS CLEARINGHOUSE™ | judge: IES practice guide synthesizing existing rigorous research into evidence-rated recommendations for teaching English learners.
+- [firecrawl] judge_summary | type=None | What Is Differentiated Instruction? | judge: An explainer article that defines differentiated instruction and summarizes it as a teaching approach; it reports no new results.
+- [firecrawl] judge_summary | type=None | Assessment in Education: Principles, Policy & Practice | judge: The abstract explicitly calls itself a literature review of classroom formative assessment.
+- [keenable] openalex_type, title_keyword, judge_summary | type=review | A review of deep learning-based deformable medical image registration | judge: This is a survey that classifies and reviews existing deep learning methods for deformable medical image registration.
+- [linkup] judge_summary | type=None | Content similarity detection — Grokipedia | judge: Encyclopedia-style entry (Grokipedia) that summarizes existing knowledge about content similarity detection.
+- [linkup] judge_summary | type=None | Supervised similarity measure  |  Machine Learning  |  Google for Developers | judge: Tutorial page from Google's ML course explaining established supervised similarity measure concepts; no new results.
+- [linkup] judge_summary | type=None | 2D Feature Tracking — Part 2: Feature Description | judge: Tutorial-style blog series explaining existing feature descriptor methods; summarizes known techniques.
+- [linkup] title_keyword, judge_summary | type=article | Similarity of Neural Network Models: A Survey of Functional and Representational Measures | judge: Survey giving a comprehensive overview of existing neural network similarity measures and summarizing prior results.
+- [linkup] judge_summary | type=article | Feature detection and description for image matching: from hand-crafted design to deep lea | judge: Review paper covering feature detection and description, from hand-crafted methods to deep learning descriptors.
+- [linkup] title_keyword, judge_summary | type=None | 3D Deep Learning: Data Representations Review | judge: Explicitly a review of deep learning methods, datasets, and future directions for 3D data.
+- [linkup] judge_summary | type=None | Similarity learning — Grokipedia | judge: An encyclopedia entry (Grokipedia) that summarizes existing knowledge about similarity and metric learning.
+- [parallel] title_keyword, judge_summary | type=article | Image Matching from Handcrafted to Deep Features: A Survey | judge: A survey reviewing image matching methods, from handcrafted to deep features, with comparative experiments and future directions.
+- [parallel] openalex_type, title_keyword, judge_summary | type=review | A survey of traditional and deep learning-based feature descriptors for high dimensional d | judge: Self-described survey covering over 330 papers on traditional and deep feature descriptors, datasets, and challenges.
+- [parallel] title_keyword, judge_summary | type=article | A Decade Survey of Content Based Image Retrieval Using Deep Learning | judge: Comprehensive survey of a decade of deep learning methods for content-based image retrieval, with taxonomy and performance analysis.
+- [parallel] judge_summary | type=preprint | From handcrafted to deep local features | judge: Overview tracing local feature methods from handcrafted to deep learning, covering benchmarks and relevant literature.
+- [perplexity] title_keyword, judge_summary | type=article | Similarity of Neural Network Models: A Survey of Functional and Representational Measures | judge: Survey giving a comprehensive overview of existing neural network similarity measures and summarizing prior results.
+- [valyu] judge_summary | type=preprint | From handcrafted to deep local features | judge: Overview tracing local feature methods from handcrafted to deep learning, covering benchmarks and relevant literature.
+- [valyu_academic] judge_summary | type=preprint | From handcrafted to deep local features | judge: Overview tracing local feature methods from handcrafted to deep learning, covering benchmarks and relevant literature.
+- [valyu_academic] title_keyword, judge_summary | type=article | Similarity of Neural Network Models: A Survey of Functional and Representational Measures | judge: Survey giving a comprehensive overview of existing neural network similarity measures and summarizing prior results.
+- [exa] judge_summary | type=None | What is XBRL? | XBRL | judge: Explanatory web page describing an existing standard (XBRL); reports no new research results.
+- [exa] judge_summary | type=article | Digital Corporate Reporting: Research Developments and Implications | judge: Literature review synthesizing existing research on digital corporate reporting and XBRL, identifying future research avenues.
+- [exa] judge_summary | type=None | EUROPEAN SECURITIES | judge: An introductory overview of XBRL, its global use, governance and benefits, written in response to ESMA's questions.
+- [exa_research] judge_summary | type=article | XBRL technology adoption and consequences: A synthesis of theories and suggestions of futu | judge: Literature review synthesizing prior XBRL research on adoption incentives and consequences, plus suggestions for future research.
+- [exa_research] judge_summary | type=None | XBRL and the qualitative characteristics of useful financial statement information | judge: Thesis explicitly conducted as a literature review of journal articles and working papers on XBRL.
+- [firecrawl] judge_summary | type=None | Future Trends in XBRL and Financial Reporting | judge: Overview of XBRL trends and its role in financial reporting; seems to summarize existing developments, not new results.
+- [firecrawl] judge_summary | type=None | What is XBRL? | XBRL | judge: Explanatory web page describing an existing standard (XBRL); reports no new research results.
+- [firecrawl] judge_summary | type=None | XBRL Adoption and Impact on Financial Reporting Transparency - Recent articles and discove | judge: Topic aggregation web page listing existing research papers and news; it reports no new results.
+- [firecrawl] judge_summary | type=None | What is XBRL: Learn the Definition, its Benefits, and Trends - AIT Global Inc | judge: Explanatory web page that sums up what XBRL is, its benefits, and trends. It reports no new results.
+- [firecrawl] judge_summary | type=None | XBRL: Modernizing Government Financial Reporting | judge: Explanatory web resource page that summarizes what XBRL is and its role in government reporting; no new results.
+- [firecrawl_research] judge_summary | type=None | XBRL Adoption and Impact on Financial Reporting Transparency - Recent articles and discove | judge: Topic aggregation web page listing existing research papers and news; it reports no new results.
+- [firecrawl_research] judge_summary | type=None | XBRL Adoption and Impact on Financial Reporting Transparency | Financial Accounting | Acco | judge: Nature Index topic page that summarizes existing research on XBRL adoption and financial reporting transparency.
+- [firecrawl_research] judge_summary | type=None | International Accounting | Accounting, Auditing and Accountability | Social sciences | Top | judge: Nature Index topic page that gives an overview of the international accounting research field; it reports no new results.
+- [keenable] judge_summary | type=None | Benefits of XBRL | judge: Tutorial-style educational section, with learning objectives, explaining XBRL's established benefits; it reports no new results.
+- [keenable] judge_summary | type=None | What is XBRL? | XBRL | judge: Explanatory web page describing an existing standard (XBRL); reports no new research results.
+- [keenable] judge_summary | type=None | Why XBRL matters to investors — and should matter to you too | judge: Explanatory industry article summarizing XBRL benefits and existing error data; no new original research reported.
+- [keenable] judge_summary | type=None | Reporting Technology - including XBRL | judge: Topic overview web page summarizing surveys, the CFA report and discussions on reporting technology; it reports no new results.
+- [linkup] judge_summary | type=None | Benefits of XBRL | judge: Tutorial-style educational section, with learning objectives, explaining XBRL's established benefits; it reports no new results.
+- [linkup] judge_summary | type=None | What is XBRL? | XBRL | judge: Explanatory web page describing an existing standard (XBRL); reports no new research results.
+- [linkup] judge_summary | type=None | How Different Industries are Adopting XBRL Taxonomies - Ez-XBRL | judge: Vendor blog post giving an overview of how industries adopt XBRL taxonomies; summarizes existing work, no new results.
+- [linkup] judge_summary | type=None | XBRL Financial Reporting System: Definition, Importance, Benefits, and Challenges | judge: Explanatory web article that summarizes XBRL's definition, benefits, and challenges; it reports no new research results.
+- [linkup] judge_summary | type=None | XBRL – Transforming Traditional Financial Reporting | judge: Reads like an overview of XBRL's role in financial reporting; no new data or study is described.
+- [linkup] judge_summary | type=None | B_3_XBRL | judge: Presentation slides on XBRL, likely an educational overview rather than a report of new research results.
+- [linkup] judge_summary | type=None | What Are the Key Benefits of XBRL for Financial Reporting? | judge: An explainer-style web article that summarizes the known benefits of XBRL; it reports no new results.
+- [linkup] judge_summary | type=None | How XBRL Filing Helps Improve Transparency, Accuracy & Compliance in Financial Reporting | judge: Promotional blog post explaining known XBRL benefits; reports no new research results or data.
+- [linkup] judge_summary | type=None | Demystifying XBRL | SQL Power | judge: Explanatory web page that explains XBRL concepts rather than reporting new research results.
+- [linkup] judge_summary | type=None | XBRL 2025: Driving Transparency, Accuracy, and Compliance in Financial Reporting - Ez-XBRL | judge: Vendor blog post giving an overview of the XBRL standard and its benefits; no new results.
+- [parallel] judge_summary | type=article | Digital Corporate Reporting: Research Developments and Implications | judge: Literature review synthesizing existing research on digital corporate reporting and XBRL, identifying future research avenues.
+- [parallel] judge_summary | type=None | What is XBRL? | XBRL | judge: Explanatory web page describing an existing standard (XBRL); reports no new research results.
+- [parallel] judge_summary | type=None | FASB In Focus | judge: An explanatory FASB staff overview of XBRL and the GAAP Taxonomy, summarizing existing standards and background, not new results.
+- [parallel] title_keyword, judge_summary | type=None | eXtensible Business Reporting Language (XBRL): A Review and Implications for Future Resear | judge: Title says it's a review of XBRL research and its implications for future research.
+- [parallel] judge_summary | type=None | The Standard for Reporting | XBRL | judge: Informational web page giving an overview of the existing XBRL standard; it reports no new research results.
+- [parallel] judge_summary | type=None | Financial Statements in XBRL | XBRL | judge: An explanatory web page that describes how XBRL handles financial statements. It reports no new results.
+- [parallel] judge_summary | type=None | eXtensible Business | judge: Explanatory guide for investors that describes XBRL, its benefits and challenges; it doesn't report new research results.
+- [perplexity] judge_summary | type=None | XBRL  | judge: Informational web page explaining XBRL and its benefits; summarizes existing knowledge, reports no new research results.
+- [perplexity] judge_summary | type=None | Copyright 2004 PricewaterhouseCoopers LLP All Rights Reserved | judge: PwC Technology Forecast overview of XBRL standardization: an industry overview, not original research results.
+- [valyu] judge_summary | type=None | What Are the Key Benefits of XBRL for Financial Reporting? | judge: An explainer-style web article that summarizes the known benefits of XBRL; it reports no new results.
+- [valyu] judge_summary | type=None | Benefits of XBRL | judge: Tutorial-style educational section, with learning objectives, explaining XBRL's established benefits; it reports no new results.
+- [valyu] judge_summary | type=None | XBRL – eXtensible Business Reporting Language  | judge: Encyclopedia-style overview of XBRL's role in financial reporting; it summarizes existing knowledge rather than reporting new results.
+- [exa] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling existing observational studies on Rh blood groups and malaria.
+- [exa] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [exa] openalex_type, judge_summary | type=review | Blood group antigens and malaria susceptibility | judge: This is a review that pulls together existing evidence on how blood-group antigens affect malaria susceptibility.
+- [exa] openalex_type, title_keyword, judge_summary | type=review | Effect of ABO blood group on asymptomatic, uncomplicated and placental Plasmodium falcipar | judge: This is a systematic review and meta-analysis that pools results from published studies on ABO blood group and malaria.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [exa_research] openalex_type, judge_summary | type=review | Blood group antigens and malaria susceptibility | judge: This is a review that pulls together existing evidence on how blood-group antigens affect malaria susceptibility.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | ABO and Rh blood groups and risk of infection: systematic review and meta-analysis | judge: Systematic review and meta-analysis pooling published studies on blood groups and infection risk.
+- [firecrawl] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [firecrawl] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 existing observational studies on Rh blood group and malaria.
+- [firecrawl] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling existing observational studies on Rh blood group and malaria.
+- [firecrawl] openalex_type, title_keyword, judge_summary | type=review | Impact of ABO Blood Groups on Malaria Susceptibility and Severity: A Systematic Review | judge: Systematic review of 10 existing studies on ABO blood groups and how severe malaria gets.
+- [keenable] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [keenable] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis that pools existing studies on Rhesus blood groups and malaria risk.
+- [keenable] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling existing observational studies on Rh blood groups and malaria.
+- [keenable] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling existing observational studies on Rh blood groups and malaria.
+- [keenable] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 existing observational studies on Rh blood groups and malaria.
+- [keenable] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection:: A Systematic Review and Me | judge: Systematic review and meta-analysis pooling 36 existing observational studies on Rh blood groups and malaria.
+- [keenable] judge_summary | type=None | Verifying... | judge: Systematic review and meta-analysis pooling observational studies on the link between Rh blood group and malaria risk.
+- [linkup] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [linkup] openalex_type, judge_summary | type=review | Blood group antigens and malaria susceptibility | judge: This is a review that pulls together existing evidence on how blood-group antigens affect malaria susceptibility.
+- [linkup] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 existing observational studies on Rh blood group and malaria.
+- [linkup] judge_summary | type=None | When Did Rh Negative Blood First Appear? | judge: Web article summarizing existing genetics, distribution, and evolutionary theories about Rh-negative blood; no new results.
+- [linkup] judge_summary | type=None | Linkages between blood groups and malaria... : Journal of Vector Borne Diseases | judge: The title and opening suggest a broad review of how blood groups are linked to malaria, not new findings.
+- [linkup] judge_summary | type=None | Where in the World Is the Rh Negative Blood Type? | judge: Popular web article summarizing existing knowledge on Rh-negative prevalence, theories, and health significance.
+- [linkup] judge_summary | type=None | Linkages between blood groups and malaria... : Journal of Vector Borne Diseases | judge: The title and opening suggest a broad review of how blood groups are linked to malaria, not new findings.
+- [parallel] title_keyword, judge_summary | type=None | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling existing observational studies on Rh blood groups and malaria.
+- [parallel] openalex_type, judge_summary | type=review | Blood group antigens and malaria susceptibility | judge: This is a review that pulls together existing evidence on how blood-group antigens affect malaria susceptibility.
+- [perplexity] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [perplexity] openalex_type, judge_summary | type=review | Blood group antigens and malaria susceptibility | judge: This is a review that pulls together existing evidence on how blood-group antigens affect malaria susceptibility.
+- [perplexity] judge_summary | type=None | Linkages between blood groups and malaria... : Journal of Vector Borne Diseases | judge: The title and opening suggest a broad review of how blood groups are linked to malaria, not new findings.
+- [perplexity] openalex_type, title_keyword, judge_summary | type=review | ABO and Rh blood groups and risk of infection: systematic review and meta-analysis | judge: Systematic review and meta-analysis pooling published studies on blood groups and infection risk.
+- [valyu] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [valyu_academic] openalex_type, title_keyword, judge_summary | type=review | Association between Rhesus Blood Groups and Malaria Infection: A Systematic Review and Met | judge: Systematic review and meta-analysis pooling 36 prior observational studies on Rh blood groups and malaria.
+- [exa] openalex_type, title_keyword, judge_summary | type=review | A Review and Evaluation of the Data Supporting Internal Use of Helichrysum italicum | judge: Review of existing research and clinical trials on internal use of Helichrysum italicum.
+- [exa] openalex_type, judge_summary | type=review | Separation of phytochemicals from Helichrysum italicum: An analysis of different isolation | judge: The abstract says it is a literature review of the phytochemicals, isolation techniques and bioactivity of Helichrysum italicum.
+- [exa] judge_summary | type=None | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [exa] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | A Review and Evaluation of the Data Supporting Internal Use of Helichrysum italicum | judge: Review of existing research and clinical trials on internal use of Helichrysum italicum.
+- [exa_research] openalex_type, judge_summary | type=review | Separation of phytochemicals from Helichrysum italicum: An analysis of different isolation | judge: The abstract says it is a literature review of the phytochemicals, isolation techniques and bioactivity of Helichrysum italicum.
+- [exa_research] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [exa_research] openalex_type, title_keyword, judge_summary | type=review | Arzanol: A Review of Chemical Properties and Biological Activities | judge: Literature review gathering 2007–2025 findings on arzanol's chemistry, bioactivities, and pharmacokinetics.
+- [firecrawl] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [firecrawl] judge_summary | type=None | Helichrysum italicum: Analytical Chemistry | judge: This is a reference-database entry that summarizes published analytical chemistry studies on Helichrysum italicum.
+- [firecrawl] title_keyword, judge_summary | type=None | Helichrysum - an overview | ScienceDirect Topics | judge: ScienceDirect Topics overview page compiling chapter excerpts that summarize existing literature on Helichrysum.
+- [firecrawl] judge_summary | type=None | Helichrysum italicum: From Extraction, Distillation, and Encapsulation ... | judge: The broad title covering extraction through health effects suggests a review summarizing existing research on Helichrysum italicum.
+- [firecrawl] judge_summary | type=None | Beneficial Biological Effects of Helichrysum italicum | judge: The title and opening suggest a review of the known biological effects of Helichrysum italicum.
+- [firecrawl] judge_summary | type=None | The Science Behind Helichrysum Italicum Essential Oil | judge: Web page summarizing existing research on composition, extraction, and cosmetic applications of Helichrysum italicum oil.
+- [firecrawl] openalex_type, judge_summary | type=review | Helichrysum italicum: From traditional use to scientific data | judge: Ethnopharmacological review summarizing traditional uses and existing scientific data on Helichrysum italicum.
+- [firecrawl] judge_summary | type=None | Helichrysum hydrosol | Research and innovation | judge: Web page summarizing traditional uses and known properties of Helichrysum oil; reports no new results.
+- [firecrawl_research] judge_summary | type=None | Helichrysum italicum: From traditional use to scientific data | judge: The title "From traditional use to scientific data" suggests a review summarizing existing literature on Helichrysum italicum.
+- [firecrawl_research] judge_summary | type=None | Major bioactive compounds from Helichrysum italicum extracts. | judge: Figure from a review on Helichrysum italicum covering extraction techniques and health effects reported in earlier studies.
+- [firecrawl_research] title_keyword, judge_summary | type=None | A comprehensive review on the metabolomic profiles, pharmacological properties, and biolog | judge: The title calls it a comprehensive review that summarizes existing work on Helichrysum metabolomics and pharmacology.
+- [firecrawl_research] judge_summary | type=None | Separation of phytochemicals from Helichrysum italicum: An analysis of different isolation | judge: The abstract says it is a literature review of the phytochemicals, isolation techniques and bioactivity of Helichrysum italicum.
+- [firecrawl_research] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [keenable] judge_summary | type=None | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [keenable] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [linkup] judge_summary | type=None | Helichrysum Italicum | judge: Encyclopedia-style entry that summarizes the plant's description, essential oil composition, and properties, citing prior studies.
+- [linkup] judge_summary | type=None | Holy Helichyrsum! - Dr. Sarah Lobisco | judge: Blog post by a physician summarizing previously published rodent studies on helichrysum and grapefruit extracts.
+- [linkup] judge_summary | type=None | What Is Helichrysum and What Is It Used For? | judge: An explainer web page that summarizes what's already known about Helichrysum oil's chemistry and uses. It reports no new results.
+- [linkup] openalex_type, judge_summary | type=review | Helichrysum italicum: From traditional use to scientific data | judge: Ethnopharmacological review summarizing traditional uses and existing scientific data on Helichrysum italicum.
+- [linkup] judge_summary | type=None | Helichrysum Extract — Ingredient Encyclopedia | DIY Cosmetica | judge: Ingredient encyclopedia entry that summarizes existing knowledge and research on helichrysum extract.
+- [parallel] judge_summary | type=None | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [parallel] title_keyword, judge_summary | type=None | A Review and Evaluation of the Data Supporting Internal Use of Helichrysum italicum | judge: Review of existing research and clinical trials on internal use of Helichrysum italicum.
+- [perplexity] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [perplexity] openalex_type, judge_summary | type=review | Separation of phytochemicals from Helichrysum italicum: An analysis of different isolation | judge: The abstract says it presents a literature review of H. italicum phytochemicals, separation methods and their biological activities.
+- [valyu] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [valyu_academic] openalex_type, judge_summary | type=review | Helichrysum italicum: From Extraction, Distillation, and Encapsulation Techniques to Benef | judge: Explicitly a review of current knowledge on Helichrysum italicum health effects and extraction techniques.
+- [valyu_academic] openalex_type, judge_summary | type=review | From Chemical Diversity to Biological Activity in Heracleum: Phytochemical Variability, Bi | judge: Explicitly a review synthesizing literature on Heracleum phytochemistry, bioactivity and safety from Scopus/WoS searches.
+- [exa] title_keyword, judge_summary | type=article | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [exa_research] title_keyword, judge_summary | type=article | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [firecrawl] title_keyword, judge_summary | type=None | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [firecrawl_research] title_keyword, judge_summary | type=None | Rural Economy - an overview | judge: "An overview" page that compiles excerpts from existing reference literature on rural economy.
+- [firecrawl_research] judge_summary | type=book-chapter | Linkages Between Agriculture, Poverty and Natural Resource Use in Mountainous Regions of S | judge: Book chapter synthesizing empirical research from 2007–2011 to describe linkages and derive policy recommendations.
+- [keenable] title_keyword, judge_summary | type=None | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [keenable] title_keyword, judge_summary | type=article | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [linkup] title_keyword, judge_summary | type=None | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [linkup] judge_summary | type=None | Few rural families are able to access credit: report | judge: News story summarizing findings from a separately published household survey report, not original research.
+- [linkup] title_keyword, judge_summary | type=None | (PDF) Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Liter | judge: Explicitly a literature review summarizing prior studies on rural credit access in Vietnam.
+- [parallel] title_keyword, judge_summary | type=None | Access to Rural Credit Markets in Developing Countries, the Case of Vietnam: A Literature  | judge: Self-described literature review of existing research and evidence on rural credit access in Vietnam.
+- [perplexity] judge_summary | type=None | sustainability | judge: Explicitly labeled a literature review summarizing existing research on rural credit access in Vietnam.
+- [exa] judge_summary | type=None | 2.5. Fundamentals of Constraints | judge: Manual or textbook-style section explaining standard constraint methods in multibody dynamics; no new results.
+- [exa] judge_summary | type=None | Chapter 4. Basic Kinematics of Constrained Rigid Bodies | judge: Textbook chapter that teaches basic, established concepts: degrees of freedom and kinematic constraints of rigid bodies.
+- [exa] judge_summary | type=None | Kinematic Constraints and DOF Counting (Grübler/Kutzbach) | Robotics Kinematics and Dynami | judge: Educational tutorial lesson explaining established DOF counting methods (Grübler/Kutzbach); no new results.
+- [exa] judge_summary | type=None | 5.1. Joints in Motion | judge: This is a software manual or reference section explaining joint constraint equations and friction. It does not report new results.
+- [exa] judge_summary | type=None | Model Constraints | judge: Software documentation/reference page explaining established constraint and joint concepts; no new results reported.
+- [exa] judge_summary | type=None | Introduction to multibody systems &mdash; Exudyn1.14.6 1.14.6 documentation | judge: Tutorial-style documentation introducing multibody systems, summarizing textbook knowledge and historical development.
+- [exa] judge_summary | type=other | Appendix E: Multibody System Simulation | judge: Textbook appendix that explains established multibody simulation methods; it does not report new results.
+- [exa] judge_summary | type=None | Modeling Joint Connections - MATLAB & Simulink | judge: This is MATLAB/Simulink documentation, a tutorial-style reference explaining joint modeling concepts. It reports no new results.
+- [exa] judge_summary | type=None | The Modeling of Single/n dof Mechanical Systems | judge: Lecture or tutorial material explaining standard mechanical system modeling concepts such as constraints and kinematic pairs.
+- [exa] judge_summary | type=None | Theory | HydroChrono | judge: Documentation page explaining established multibody dynamics theory; tutorial/reference content, not new results.
+- [exa_research] judge_summary | type=other | Appendix E: Multibody System Simulation | judge: Textbook appendix that explains established multibody simulation methods; it does not report new results.
+- [exa_research] judge_summary | type=None | Formulation for planar multibody dynamics | judge: Tutorial/textbook-style chapter explaining established multibody dynamics concepts with citations; no new results.
+- [exa_research] judge_summary | type=book-chapter | Handling of Constraints in Multibody Systems Dynamics | judge: A textbook chapter that teaches established techniques for handling constraints in multibody dynamics; it doesn't report new results.
+- [exa_research] judge_summary | type=book | Multibody Systems: An Introduction to the Kinematics and Dynamics of Systems of Rigid Bodi | judge: Introductory textbook covering the basics of rigid multibody kinematics and dynamics; it summarizes established knowledge.
+- [exa_research] judge_summary | type=None | Dynamics formulations for the real-time simulation of constrained motion | judge: Describes state of the art in formulating constrained multibody dynamics equations; a survey of existing formulations.
+- [exa_research] judge_summary | type=article | Multibody dynamics in robotics with focus on contact events | judge: Tutorial-style paper that revisits existing Newton–Euler multibody and contact modeling methods and illustrates them with example applications.
+- [exa_research] openalex_type, judge_summary | type=review | Geometric methods and formulations in computational multibody system dynamics | judge: Explicitly provides an exhaustive summary and panoramic overview of the last decade's developments: a review.
+- [firecrawl] judge_summary | type=None | Chapter 4. Basic Kinematics of Constrained Rigid Bodies | judge: Textbook chapter that teaches basic, established concepts: degrees of freedom and kinematic constraints of rigid bodies.
+- [firecrawl] judge_summary | type=None | 2.5. Fundamentals of Constraints | judge: Manual or textbook-style section explaining standard constraint methods in multibody dynamics; no new results.
+- [firecrawl] judge_summary | type=None | The Principle of Kinematic Constraint - Practical Precision | judge: A tutorial-style web page explaining the established principle of kinematic constraint and how to apply it in design.
+- [firecrawl] judge_summary | type=None | CONSTRAINED SYSTEMS IN | judge: Tutorial-style presentation surveying constraint concepts, classifications, history and modeling in mechanics and control.
+- [firecrawl] judge_summary | type=None | Tutorial on Kinematic Constraints December 11, 2006 | judge: Course tutorial explaining established kinematic and quasi-kinematic constraint concepts, drawing on existing references and COTS examples.
+- [firecrawl] judge_summary | type=None | Degrees of Freedom & Kinematic Constraints Explained | Engineering Dynamics Part 18 | judge: Educational lecture video explaining established dynamics concepts (degrees of freedom); tutorial, not new results.
+- [firecrawl] judge_summary | type=None | Multi Body | judge: Introductory textbook chapter explaining multibody system concepts and coordinate systems, not reporting new results.
+- [firecrawl] judge_summary | type=None | Kinematic Constraints | judge: This reads like a software manual or reference entry that explains existing concepts. It does not report new results.
+- [firecrawl_research] judge_summary | type=book-chapter | Introduction | judge: Book introduction chapter citing extensive prior multibody dynamics literature; appears to review background rather than report new results.
+- [firecrawl_research] title_keyword, judge_summary | type=None | Multibody System - an overview | ScienceDirect Topics | judge: ScienceDirect Topics overview page compiling chapter excerpts that summarize multibody system concepts.
+- [firecrawl_research] judge_summary | type=book | Dynamics of Multibody Systems | judge: Textbook presenting systematic formalisms for multibody dynamics; an educational and reference work, not new results.
+- [firecrawl_research] judge_summary | type=None | Multibody Analysis Guide | judge: Software user guide/manual explaining multibody joint modeling; reference documentation, not new research results.
+- [keenable] judge_summary | type=None | Multibody system - Wikipedia | judge: Wikipedia encyclopedia entry summarizing existing knowledge on multibody systems.
+- [keenable] judge_summary | type=None | Chapter 4. Basic Kinematics of Constrained Rigid Bodies | judge: Textbook chapter that teaches basic, established concepts: degrees of freedom and kinematic constraints of rigid bodies.
+- [keenable] judge_summary | type=None | Crank mechanism | judge: Software documentation example or tutorial showing how to use connector elements; it reports no new research results.
+- [keenable] judge_summary | type=None | 2.5. Fundamentals of Constraints | judge: Manual or textbook-style section explaining standard constraint methods in multibody dynamics; no new results.
+- [keenable] judge_summary | type=None | 4.1.2&nbsp;Crank mechanism | judge: Software manual tutorial example showing how to use connector elements; documentation, not a report of new research findings.
+- [keenable] judge_summary | type=None | 4.1.2&nbsp;Crank mechanism | judge: Software manual tutorial example showing how to use connector elements; documentation, not a report of new research findings.
+- [linkup] judge_summary | type=None | Physics:Multibody system | judge: Encyclopedia-style entry defining and summarizing the field of multibody system dynamics.
+- [linkup] judge_summary | type=None | Understanding Constraints in Multibody Dynamics: Degrees of Freedom and Joint Types | judge: Tutorial-style explainer on established concepts like degrees of freedom, Gruebler count, and joint types; no new results.
+- [linkup] judge_summary | type=None | Multibody system — Grokipedia | judge: Encyclopedia entry (Grokipedia) that defines and summarizes existing knowledge about multibody systems.
+- [linkup] judge_summary | type=None | Multibody System Dynamics Notes | judge: Course notes that teach established multibody dynamics topics to students, which is tutorial and textbook material.
+- [linkup] judge_summary | type=None | Multibody system - Wikipedia | judge: Wikipedia encyclopedia entry summarizing existing knowledge on multibody systems.
+- [linkup] judge_summary | type=None | Multibody system &mdash; Wikipedia Republished // WIKI 2 | judge: Republished Wikipedia encyclopedia entry explaining established multibody system concepts, joints, and constraints.
+- [linkup] title_keyword, judge_summary | type=None | Constrained Motion in Multibody Dynamics - Overview | StudyGuides.com | judge: Encyclopedia-style study guide overview summarizing established concepts of constrained motion in multibody dynamics.
+- [linkup] judge_summary | type=None | Degrees of freedom (mechanics) - WikiMili, The Best Wikipedia Reader | judge: Wikipedia-derived encyclopedia entry explaining established mechanics concepts about degrees of freedom.
+- [linkup] judge_summary | type=None | Constraints & Degrees of Freedom Explained for Engineers & Scientists | judge: Tutorial-style explainer on known concepts in mechanics; it reports no new results.
+- [linkup] judge_summary | type=None | Modeling mechanical systems - Help Center | judge: Help center tutorial explaining existing mechanics modeling concepts in Modelica; it reports no new research results.
+- [parallel] judge_summary | type=book-chapter | Constraints in Multibody Systems | judge: Textbook-style chapter explaining standard constraint formulations for multibody systems, not new results.
+- [parallel] judge_summary | type=None | This page intentionally left blank | judge: Textbook front matter (Dynamics of Multibody Systems, 3rd ed.), which teaches established multibody dynamics material.
+- [parallel] judge_summary | type=None | 2.5. Fundamentals of Constraints | judge: Manual or textbook-style section explaining standard constraint methods in multibody dynamics; no new results.
+- [parallel] judge_summary | type=None | Model Constraints | judge: Software documentation/reference page explaining established constraint and joint concepts; no new results reported.
+- [parallel] judge_summary | type=None | Introduction to multibody systems - Exudyn documentation | judge: Tutorial-style documentation page that explains established multibody kinematics concepts; it reports no new results.
+- [parallel] judge_summary | type=None | Nonholonomic Constraints &#8212; Learn Multibody Dynamics | judge: Textbook chapter with learning objectives that teaches established multibody dynamics concepts. It does not report new results.
+- [parallel] judge_summary | type=None | Prof. Luca Bascetta | judge: A short biography page summarizing a professor's background and research interests; it reports no new research results.
+- [parallel] judge_summary | type=None | Introduction to multibody systems &mdash; Exudyn1.14.6 1.14.6 documentation | judge: Tutorial-style documentation introducing multibody systems, summarizing textbook knowledge and historical development.
+- [parallel] judge_summary | type=None | Multibody Analysis Guide | judge: Software user guide/manual documenting existing ANSYS multibody features; reference documentation, not new research results.
+- [parallel] judge_summary | type=None | MODERN ROBOTICS | judge: Textbook on robotics mechanics, planning, and control that teaches established material rather than presenting new results.
+- [perplexity] judge_summary | type=None | Multibody Dynamics Simulation | judge: Opens with a general definition, which reads like a textbook, chapter or reference entry summarizing the field.
+- [perplexity] judge_summary | type=None | Assembly - MATLAB & Simulink | judge: Software documentation page with tutorials and reference material; doesn't report new research results.
+- [perplexity] judge_summary | type=None | 2.5. Fundamentals of Constraints | judge: Textbook/manual-style section explaining standard multibody constraint fundamentals and methods, not new results.
+- [perplexity] judge_summary | type=None | Multibody Analysis Guide | judge: Software user guide/manual documenting existing ANSYS multibody features; reference documentation, not new research results.
+- [perplexity] judge_summary | type=None | Multibody system - Wikipedia | judge: Wikipedia encyclopedia entry summarizing existing knowledge on multibody systems.
+- [perplexity] judge_summary | type=None | 2.3. Connecting Multibody Components with Joint Elements | judge: Software documentation/manual chapter explaining existing joint element features and methods; reference material, not new results.
+- [perplexity] judge_summary | type=None | AN INTRODUCTION | judge: Introductory robotics course notes/textbook covering established basics of robot mechanics; educational summary, not new results.
+- [valyu] judge_summary | type=None | Multibody system - Wikipedia | judge: Wikipedia encyclopedia entry summarizing existing knowledge on multibody systems.
+- [valyu] judge_summary | type=None | Chapter 4. Basic Kinematics of Constrained Rigid Bodies | judge: Textbook chapter that teaches basic, established concepts: degrees of freedom and kinematic constraints of rigid bodies.
+- [valyu] judge_summary | type=book-chapter | Multibody Systems Formulation | judge: Probably a book chapter presenting the standard multibody formulation, which is textbook-style background rather than new results.
+- [exa] judge_summary | type=None | | National Institute for International Education | judge: Institutional web page giving reference information about the TOPIK test. It reports no new research results.
+- [exa] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [exa] judge_summary | type=None | Official Site of Korea Tourism Org.: VisitKorea - About Korea - Culture - Korean Language  | judge: Tourism website reference page giving general information about the TOPIK exam; no new research results.
+- [exa] judge_summary | type=None | 資格の活用について | judge: Informational web page listing existing uses of TOPIK certification; it reports no new research results.
+- [exa] judge_summary | type=None | KU 건국대학교 KONKUK UNIV. | judge: University web page listing the benefits of a Korean language test score; it gives reference information, not new results.
+- [exa] judge_summary | type=None | TOPIK | 워싱턴 한국교육원 | judge: Informational reference page describing the TOPIK exam's purpose, eligibility and uses; it reports no new research results.
+- [exa_research] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [exa_research] title_keyword, judge_summary | type=article | A review study on discourse-analytical approaches to language testing policy in the South  | judge: Self-described review study synthesizing prior discourse-analytical research on language testing policy contexts in Korea.
+- [exa_research] judge_summary | type=article | Understanding argument based validation research in language testing: from the high-stakes | judge: Discussion paper that describes the AUA framework and reviews empirical validation studies; it reports no new data.
+- [firecrawl] judge_summary | type=None | Taking the Topik (Korean Proficiency Exam) in Korea | judge: Informational blog post describing an existing exam, not reporting new research results.
+- [firecrawl] judge_summary | type=None | Seoul Global Center 서울글로벌센터 | judge: Informational guide post explaining TOPIK II's importance for studying in Korea; no new research results.
+- [firecrawl] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [firecrawl] judge_summary | type=None | TOPIK Test Explained: Levels 1 to 6, Format, Scores and Fees | TOPIK GUIDE - The Complete  | judge: Explanatory guide web page summarizing existing information about the TOPIK test; no new results.
+- [firecrawl] judge_summary | type=None | Language Proficiency Requirements & TOPIK | Plan your studies | Study in Korea | Run by Ko | judge: Government web page giving reference information on language requirements and TOPIK; it reports no new research results.
+- [firecrawl] judge_summary | type=None | TOPIK Exam in South Korea and University Admissions | judge: Informational web page that summarizes existing TOPIK levels and admission requirements. It reports no new research.
+- [firecrawl] judge_summary | type=None | Test of Proficiency in Korean (TOPIK) | Korean Education Center in Seattle | judge: An informational web page describing the TOPIK exam and its schedule; it reports no new research results.
+- [firecrawl_research] title_keyword, judge_summary | type=article | A review study on discourse-analytical approaches to language testing policy in the South  | judge: Self-described review study synthesizing prior discourse-analytical research on language testing policy contexts in Korea.
+- [firecrawl_research] judge_summary | type=article | Common European Framework of Reference for Language (CEFR) and Test of Proficiency in Kore | judge: Self-described overview comparing existing TOPIK and CEFR systems descriptively; no new empirical data or experiments.
+- [firecrawl_research] judge_summary | type=None | Gwan-Hyeok IM | Faculty Member | Ph.D. | Konkuk University, Seoul | KU | Research profile | judge: Researcher profile page summarizing background and research interests; reports no new results.
+- [keenable] title_keyword, judge_summary | type=article | A review study on discourse-analytical approaches to language testing policy in the South  | judge: Self-described review study synthesizing prior discourse-analytical research on language testing policy contexts in Korea.
+- [keenable] judge_summary | type=None | TOPIK & KIIP 2026 — Which Korean Test for F-2-7 Points, F-5 PR and Naturalisation | judge: Explanatory web guide summarizing existing Korean language tests and immigration requirements; no new research results.
+- [keenable] judge_summary | type=None | TOPIK Visa Requirements in Korea: Which Visas Need a Score… | judge: Informational guide web page summarizing existing visa rules and TOPIK requirements; no new research results.
+- [keenable] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [keenable] judge_summary | type=None | What TOPIK Level Do You Need? University, Visa and KIIP Rules | judge: Web guide that summarizes existing TOPIK requirements from Ministry of Justice manuals; it reports no new research.
+- [keenable] judge_summary | type=None | TOPIK or KIIP — which is worth more for a Korean visa? | judge: A web guide comparing existing visa rules for TOPIK and KIIP; it reports no new research results.
+- [keenable] judge_summary | type=None | Korea Visa TOPIK Score: What Each Track Really Requires | judge: Web guide summarizing existing Korean visa TOPIK requirements; no new research results.
+- [keenable] judge_summary | type=None | KIIP vs. TOPIK Comparison: Which Test Is Better for Visa Changes and Permanent Residency P | judge: Informational web guide comparing existing programs and visa rules; summarizes existing information, not new research.
+- [keenable] judge_summary | type=None | TOPIK vs KIIP: Which Korean Exam Do You Need in 2026? | judge: Blog-style guide that compares and summarizes existing information on the Korean exams; it reports no new results.
+- [linkup] judge_summary | type=None | Korean Language Industry: Inside the TOPIK Boom | judge: A journalistic feature describing the Korean-language test boom, not a report of original research results.
+- [linkup] judge_summary | type=None | TOPIK (Test of Proficiency in Korean): Definition & Meaning | Mr. Visa Korea | judge: This is a glossary-style web page that defines TOPIK from existing information. It reports no new results.
+- [linkup] judge_summary | type=None | Test of Proficiency in Korean — Grokipedia | judge: Encyclopedia-style entry (Grokipedia) summarizing existing information about the TOPIK exam.
+- [linkup] judge_summary | type=None | Types of Korean Language Tests | judge: An informational web page that lists and describes existing Korean language tests; it reports no new results.
+- [linkup] judge_summary | type=None | TOPIK vs KIIP: Which Korean Exam Do You Need in 2026? | judge: Blog-style guide that compares and summarizes existing information on the Korean exams; it reports no new results.
+- [linkup] judge_summary | type=None | TOPIK I et II : Guide complet de l’examen officiel de coréen - Apprendre le coréen | judge: A guide web page that explains existing information about the TOPIK exam and gives preparation tips; it reports no new results.
+- [parallel] judge_summary | type=None | | National Institute for International Education | judge: Institutional web page giving reference information about the TOPIK test. It reports no new research results.
+- [parallel] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [parallel] judge_summary | type=None | Study in Korea | Run by Korean Government | judge: Government web portal of reference information on studying in Korea; it reports no new research results.
+- [parallel] judge_summary | type=None | 한국어능력시험 | judge: Encyclopedia entry (Encyclopedia of Korean Culture) summarizing the TOPIK exam's history, structure, and significance.
+- [parallel] judge_summary | type=None | Does it pay off to become fluent in Korean? | judge: Informational blog-style piece about the benefits of learning Korean; no new research results are reported.
+- [parallel] judge_summary | type=None | guideBook_en.pdf | judge: Informational guidebook summarizing existing TOPIK and visa requirements; reports no new research results.
+- [perplexity] title_keyword, judge_summary | type=None | [PDF] A review study on discourse-analytical approaches to language ... | judge: It calls itself a review study and draws together existing work on discourse-analytic approaches to Korean language-testing policy.
+- [perplexity] judge_summary | type=None | Theme-Based Fairs (Online) | Education Fair | Study in Korea | Run by Korean Government | judge: Informational guide page summarizing existing Korean language training programs; it reports no new research results.
+- [perplexity] title_keyword, judge_summary | type=article | Test Review: The Test of Proficiency in Korean | judge: Test review giving an overview and appraisal of TOPIK from existing information; no new empirical results.
+- [perplexity] judge_summary | type=None | Hong Kong Examinations and Assessment Authority - International & Professional Exams & Ass | judge: An informational web page describing the existing TOPIK exam, its levels and registration; it reports no new research results.
+- [perplexity] judge_summary | type=None | Study in Korea | Run by Korean Government | judge: Government web portal of reference information on studying in Korea; it reports no new research results.
+- [perplexity] judge_summary | type=None | TOPIK(Test of Proficiency in Korean) IBT | judge: Informational guide for TOPIK test takers that describes existing test policies; it reports no new research results.
+- [perplexity] judge_summary | type=None | KU 건국대학교 KONKUK UNIV. | judge: University web page listing the benefits of a Korean language test score; it gives reference information, not new results.
+- [valyu] judge_summary | type=None | TOPIK, KIIP, or EPS-TOPIK: Which Korean Language Exam Do You Actually Need? (2026) | judge: Explainer web guide that summarizes existing information about Korean exams. It reports no new research results.
+- [valyu] judge_summary | type=None | TOPIK (Test of Proficiency in Korean): Definition & Meaning | Mr. Visa Korea | judge: This is a glossary-style web page that defines TOPIK from existing information. It reports no new results.
+- [valyu] judge_summary | type=None | KIIP vs. TOPIK Comparison: Which Test Is Better for Visa Changes and Permanent Residency P | judge: Informational web guide comparing existing programs and visa rules; summarizes existing information, not new research.
+- [valyu] judge_summary | type=None | TOPIK (한국어능력시험) Guide: Levels, Scores, Test Formats, and What Each Level Gets You (2026) | judge: Web guide that summarizes existing official TOPIK information: levels, formats and score validity. It reports no new research.
+- [valyu] judge_summary | type=None | Why take TOPIK and which level do you need? — TOPIK Lab Info | judge: Informational web guide that summarizes existing TOPIK requirements and levels; it reports no new research results.
+- [firecrawl] judge_summary | type=None | [Solved] 1. When children are enrolled in child care, the parents lose some of their influ | judge: Educational quiz page with solved questions on existing child-care knowledge; it reports no new research results.
+- [firecrawl] judge_summary | type=None | Apex Performance Wellness & Rehab | judge: A wellness clinic web post summarizing existing research (Framingham Children's Study) instead of reporting new results.
+- [firecrawl] judge_summary | type=None | Curriculum Development Exam 4 and 5 (docx) - CliffsNotes | judge: Course exam answers posted as study material; they cover existing curriculum knowledge and report no new research results.
+- [firecrawl] judge_summary | type=None | Infinity fitness club | judge: Fitness club web post summarizing an existing study by Moore and colleagues on parental activity.
+- [firecrawl] judge_summary | type=None | Growth 22.1 Flashcards | judge: Quizlet study flashcards that summarize textbook material on substitute child care; no new results reported.
+- [firecrawl] judge_summary | type=None | Physically active moms have more active children: study | judge: News story reporting on a published University of Cambridge study, summarizing existing research rather than presenting original results.
+- [firecrawl] judge_summary | type=None | Rising Strains in Childcare and Early Education | Econofact | judge: Econofact policy memo that pulls together existing evidence on childcare labor economics for a general audience.
+- [firecrawl_research] title_keyword, judge_summary | type=None | Mother Child Relation - an overview | ScienceDirect Topics | judge: ScienceDirect Topics overview page that pulls together book chapter excerpts reviewing earlier research on parent–child relationships.
+- [firecrawl_research] judge_summary | type=None | Parental engagement | judge: Reads like a definitional, toolkit-style reference entry that summarizes existing evidence on parental engagement, not new results.
+- [firecrawl_research] openalex_type, title_keyword, judge_summary | type=review | Determinants of Change in Physical Activity in Children 0–6 years of Age: A Systematic Rev | judge: A systematic review that combines findings from 44 prior studies on what drives changes in physical activity in young children.
+- [keenable] title_keyword, judge_summary | type=article | A Review of the Literature on the Social and Economic Determinants of Parental Time | judge: Explicitly a literature review that brings together existing research on what determines parental time.
+- [linkup] judge_summary | type=None | What Mothers of Many Do All Day, and Other Interesting New Research | judge: Blog-style roundup that summarizes several recent research findings on family, divorce, custody and work.
+- [linkup] judge_summary | type=None | How mothering behaviors change during structural transformation | judge: Draws on existing studies from multiple disciplines to show how child-rearing changes, which makes it a synthesis or review.
+- [linkup] judge_summary | type=None | Trends in time with children in European countries: Intensification and gender convergence | judge: This chapter reviews existing studies on childcare time trends in European countries.
+- [parallel] judge_summary | type=None | Trends in time with children in European countries: Intensification and gender convergence | judge: This chapter reviews existing studies on childcare time trends in European countries.
+- [perplexity] judge_summary | type=None | How Much Time Would Another Baby Cost? | judge: A personal essay that summarizes existing sociological and economic research on how much time parenting takes.
+- [valyu] judge_summary | type=None | What Mothers of Many Do All Day, and Other Interesting New Research | judge: Blog-style roundup that summarizes several recent research findings on family, divorce, custody and work.
+- [valyu] judge_summary | type=None | Mothers' activity level depends on number and age of children: Research | judge: News story summarizing a study already published in PLOS ONE, not the original research report.
+- [valyu] judge_summary | type=None | Mums’ activity levels may depend on number and ages of children | judge: University news story reporting on a published study's findings, not the primary research article itself.
+
+## 8b. 20 kept results (seeded sample) with their survey verdicts
+- [firecrawl] type=None | Food Research International 157 (2022) 111399 | judge: Original research article analyzing the composition, nutritive value, and bioactivities of Helichrysum italicum flowers.
+- [exa_research] type=preprint | Fracking Deep Convolutional Image Descriptors | judge: Proposes a new siamese CNN framework and mining strategy for learning descriptors, with experimental results.
+- [perplexity] type=article | On the use of absolute interface coordinates in the floating frame of reference formulatio | judge: Presents a new flexible multibody formulation using absolute interface coordinates, then validates it with simulations.
+- [keenable] type=article | HPLC-DAD-ESI-QTOF-MS Determination of Bioactive Compounds and Antioxidant Activity Compari | judge: Original research reporting new HPLC-MS metabolite profiling and antioxidant measurements of Helichrysum italicum extracts.
+- [linkup] type=None | Hematological Abnormalities Among Malaria Infected Adult Patients in Association with ABO  | judge: Original study at a specific health center assessing hematological abnormalities in malaria patients by blood group.
+- [valyu_academic] type=conference-paper | Inferring geometric constraints in human demonstrations | judge: Presents a new method for inferring geometric constraints, tested experimentally with instrumented tongs.
+- [parallel] type=None | J. Sci. & Devel., Vol. 10, No. 7: 1050-1060 Tạp chí Khoa học và Phát triển 2012. Tập 10, s | judge: Original research using household survey data to analyze credit access factors for animal producers in Hai Duong.
+- [valyu_academic] type=article | Impact of the ABO and Rh Blood Groups on Malaria Incidence, Recurrence, and Severity Among | judge: This is an original eight-month study of 749 soldiers that reports new data on blood groups and malaria.
+- [keenable] type=conference-paper | DeepCD: Learning Deep Complementary Descriptors for Patch Representations | judge: Presents a new deep learning framework (DeepCD) with a new layer and experimental results.
+- [keenable] type=article | Impact of the ABO and Rh Blood Groups on Malaria Incidence, Recurrence, and Severity Among | judge: This is an original eight-month study of 749 soldiers that reports new data on blood groups and malaria.
+- [valyu] type=article | Phytochemical Profiling, Antioxidant and Cognitive-Enhancing Effect of Helichrysum italicu | judge: Original research reporting new phytochemical profiling, antioxidant assays, and in vivo cognitive-enhancement experiments.
+- [exa] type=None | Caring for children: Findings from the | judge: Statistics NZ report presenting original findings from the 2009/10 Time Use Survey on childcare.
+- [firecrawl_research] type=None | Identification and quantitative determination of the polar constituents in Helichrysum ita | judge: Original analytical study that identifies and quantifies polar constituents in Helichrysum italicum flowers and supplements.
+- [firecrawl] type=None | Kinematics and dynamics of planar multibody systems with fully Cartesian coordinates and a | judge: Develops a formulation using fully Cartesian coordinates and a generic rigid body, then tests its performance. That is new methodological work, not a review.
+- [linkup] type=None | Chapter 3: How Do Mothers Spend Their Time at Home? | judge: Report chapter comparing time-use data for working and non-working mothers; this is new data analysis, not a summary.
+- [firecrawl_research] type=article | Beyond childcare: Changes in the amount and types of parent‐child time over three decades | judge: Original analysis of Canadian time-diary data (1986–2015) reporting new trends and decomposition results.
+- [valyu] type=conference-paper | Inferring geometric constraints in human demonstrations | judge: Presents a new method for inferring geometric constraints, tested experimentally with instrumented tongs.
+- [perplexity] type=None | Rural Credit Markets in Vietnam: | judge: Thesis builds a new theoretical model and runs its own analysis of survey data on informal loan interest rates.
+- [parallel] type=None | Time Allocation of Working Mothers with Preschool Children: | judge: Original empirical analysis of Korean time use survey data on working mothers' childcare time allocation.
+- [exa_research] type=article | ABO and Rhesus blood group variability and their associations with clinical malaria presen | judge: Original cross-sectional study reporting new data on blood groups and malaria severity in Ghanaian patients.
+
+## 9. Judges
+- claude: 813 documents, 5577 point judgments | claimed yes 2001, quote verified 1917 (95.8% quote-match) | cost $79.59 | latency median 9.5s
+- codex: 813 documents, 5577 point judgments | claimed yes 1554, quote verified 1495 (96.2% quote-match) | cost $0.00 | latency median 12.6s
+- agreement claude vs codex (found): 87.8% of 3081 point judgments, kappa 0.73; claude yes 1185, codex yes 940
+- agreement claude vs codex (handed_over): 89.9% of 2496 point judgments, kappa 0.74; claude yes 732, codex yes 555
+- agreement claude vs codex (all): 88.7% of 5577 point judgments, kappa 0.74; claude yes 1917, codex yes 1495
+
+## 10. 20 judgments to spot-check (seeded; 10 yes, 10 no; claude, with codex's call)
+- [YES | codex YES] url:moorepants.github.io/learn-multibody-dynamics/motion.html (https://moorepants.github.io/learn-multibody-dynamics/motion.html)
+    Q: What are the different types of kinematic constraints in multibody systems, and how do they affect the system's degrees 
+    point: Does the response explain how holonomic constraints affect the system’s degrees of freedom?
+    quote: We described the four-bar linkage with \(N=3\) coordinates and there were \(M=2\) holonomic constraints leaving us with \(n=N-M=3-2=1\) generalized coordinates.
+- [YES | codex YES] openalex:W4383818406 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10384098/)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response mention the types of compounds (e.g., flavonoids, essential oils) primarily responsible for the bioactivities?
+    quote: In general, essential oils are more or less complex mixtures of compounds due to their beneficial properties and can be applied for various purposes such as antimicrobial and anti-oxidative action, to preserve food, and as enzyme inhibitors [ 8 , 9 , 10 , 11 ].
+- [YES | codex YES] url:sciencedirect.com/science/article/pii/S0963996922004562 (https://www.sciencedirect.com/science/article/pii/S0963996922004562)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response report on the typical biological assays or models used to evaluate the bioactivities?
+    quote: The Caco-2 cell assay was used to investigate the toxicity imposed by the flower infusions to human model cells (intestinal epithelial cells).
+- [YES | codex YES] url:regnology.net/en/resources/regulatory-topics/xbrl (https://www.regnology.net/en/resources/regulatory-topics/xbrl/)
+    Q: How does the adoption of XBRL improve the quality and transparency of financial reporting?
+    point: Does the response discuss how XBRL enhances transparency for different stakeholders (e.g., investors, regulators)?
+    quote: iXBRL is used by millions of companies around the world to prepare financial statements in a format that delivers the structured data that regulators and analysts require, while also allowing preparers to retain full control over the layout and presentation of their reports.
+- [YES | codex YES] url:iconline.ulo.pt/entities/publication/e95a5016-8190-42ab-bfb3-58e485ca2a92 (https://iconline.ulo.pt/entities/publication/e95a5016-8190-42ab-bfb3-5)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response explore the range of pharmacological bioactivities of Helichrysum italicum compounds in detail to provide a comprehensive understanding?
+    quote: Flower extracts showed antimicrobial activity against Saccharomyces cerevisiae and Komagataella phaffii, as well as against Gram-negative (Klebsiella pneumoniae) and Gram-positive (Staphylococcus aureus) bacteria.
+- [YES | codex no] url:run.unl.pt/server/api/core/bitstreams/368a897e-6e57-49b6-8d8e-eb19d0b4daf8/content (https://run.unl.pt/server/api/core/bitstreams/368a897e-6e57-49b6-8d8e-)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response explore the range of pharmacological bioactivities of Helichrysum italicum compounds in detail to provide a comprehensive understanding?
+    quote: with relevant antibacterial, antifungal and antioxidant properties.
+- [YES | codex no] url:journals.lww.com/jvbd/fulltext/2022/59030/linkages_between_blood_groups_and_malaria.1.aspx (https://journals.lww.com/jvbd/fulltext/2022/59030/linkages_between_blo)
+    Q: How consistent are the findings regarding the association between Rh-positive blood type and the odds of malaria infecti
+    point: Does the response discuss potential reasons for inconsistencies across studies, such as differences in study design or population?
+    quote: These findings are however inconclusive due to small sample size and the fact that Rh positive is highly dominant in the population when compared to Rh negative.
+- [YES | codex YES] openalex:W2043338061 (https://link.springer.com/article/10.1007/s10600-005-0069-z)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response mention the types of compounds (e.g., flavonoids, essential oils) primarily responsible for the bioactivities?
+    quote: The essential oil and its terpenoid fraction exhibited higher antimicrobial activity with respect to the terpene fraction.
+- [YES | codex YES] url:murex.mahidol.ac.th/en/publications/association-between-rhesus-blood-groups-and-malaria-infection-a-s (https://murex.mahidol.ac.th/en/publications/association-between-rhesus)
+    Q: How consistent are the findings regarding the association between Rh-positive blood type and the odds of malaria infecti
+    point: Does the response mention any studies that report contradictory or null findings regarding this association?
+    quote: The majority of the included studies (44.4%) revealed that Rh+ individuals had a lower proportion of malaria than Rh− individuals; however, the remaining studies revealed a higher or no difference in the proportion of malaria between Rh+ and Rh− individuals.
+- [YES | codex YES] openalex:W3194294154 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8399527/)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response provide specific examples of compounds along with their characterized bioactivities?
+    quote: Pinocembrin is a well investigated flavonoid of H. italicum with demonstrated anti-inflammatory action in vivo [ 29 ].
+- [no | codex no] openalex:W4409242850 (https://dl.acm.org/doi/10.1145/3728458)
+    Q: What are the two primary forms of deep learning-based descriptors, and how do they differ in their approach to measuring
+    point: Does the response identify metric learning and descriptor learning as the two primary forms of deep learning-based descriptors?
+- [no | codex YES] openalex:W7133324438 (https://onlinelibrary.wiley.com/doi/10.1002/jsfa.70550)
+    Q: How are the main bioactivities of compounds extracted from Helichrysum italicum characterized and reported?
+    point: Does the response explore the range of pharmacological bioactivities of Helichrysum italicum compounds in detail to provide a comprehensive understanding?
+- [no | codex no] url:studylib.net/doc/27426883/my-reveiw (https://studylib.net/doc/27426883/my-reveiw)
+    Q: What are the two primary forms of deep learning-based descriptors, and how do they differ in their approach to measuring
+    point: Does the response explain how each form of descriptor measures similarity?
+- [no | codex YES] openalex:W2963177757 (https://arxiv.org/pdf/1610.08904)
+    Q: What are the two primary forms of deep learning-based descriptors, and how do they differ in their approach to measuring
+    point: Does the response describe descriptor learning as generating descriptor representations from raw images or patches?
+- [no | codex no] url:sciencedirect.com/science/article/pii/S1747938X23000295 (https://www.sciencedirect.com/science/article/pii/S1747938X23000295)
+    Q: What are the two primary forms of deep learning-based descriptors, and how do they differ in their approach to measuring
+    point: Does the response explore in detail the differences in architecture between the two primary forms of deep learning-based descriptors?
+- [no | codex no] url:orbi.uliege.be/bitstream/2268/150408/1/LeThiMinhChau_Access-to-credit_JSci%26Dev2012.pdf (https://orbi.uliege.be/bitstream/2268/150408/1/LeThiMinhChau_Access-to)
+    Q: How do household assets like land size and livestock holdings affect access to rural credit and the amounts borrowed in 
+    point: Does the response indicate that livestock holdings primarily affect the amount borrowed rather than access to credit?
+- [no | codex no] url:hkeaa.edu.hk/DocLibrary/ipe/TOPIK/TOPIK-ibt-Guideline-for-Candidates-HK-Jun-2025.pdf (https://www.hkeaa.edu.hk/DocLibrary/ipe/TOPIK/TOPIK-ibt-Guideline-for-)
+    Q: What role does the Test of Proficiency in Korean (TOPIK) play in high-stakes decision-making processes for foreign resid
+    point: Does the response provide a detailed explanation of the sociopolitical role of TOPIK in shaping integration policies and national language ideologies?
+- [no | codex no] openalex:W7172394579 (https://link.springer.com/article/10.1007/s11142-026-10003-2)
+    Q: How does the adoption of XBRL improve the quality and transparency of financial reporting?
+    point: Does the response cite Liu et al. (2017) (title: An empirical investigation on the impact of XBRL adoption on information asymmetry: Evidence from Europe) and Yoon et al. (2011) to
+- [no | codex no] url:papers.neurips.cc/paper_files/paper/2020/file/52d2752b150f9c35ccb6869cbf074e48-Paper.pdf (https://papers.neurips.cc/paper_files/paper/2020/file/52d2752b150f9c35)
+    Q: What are the two primary forms of deep learning-based descriptors, and how do they differ in their approach to measuring
+    point: Does the response describe descriptor learning as generating descriptor representations from raw images or patches?
+- [no | codex no] url:project-sea-stack.github.io/HydroChrono/theory (https://project-sea-stack.github.io/HydroChrono/theory/)
+    Q: What are the different types of kinematic constraints in multibody systems, and how do they affect the system's degrees 
+    point: Does the response explore in detail the nature of nonholonomic constraints and their effect on the system’s degrees of freedom?
+
+## 11. Pooled sanity numbers (no per-vendor scores): 687 results, 813 judged units
