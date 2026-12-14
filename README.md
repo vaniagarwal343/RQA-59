@@ -2,7 +2,7 @@
 
 A rerun of RQA-99's method on 60 new ResearchQA questions, with every search API's settings made like-for-like. RQA-99 ran Exa and Valyu with research filters and Firecrawl without its own, so its configs did not match. Here each vendor with a built-in research or academic setting runs twice, at defaults and with that setting on.
 
-Status: setup. Questions not yet drawn; nothing has been run or scored.
+Status: questions drawn (60 main, 8 pilot); nothing has been searched or scored.
 
 ## Arms
 
