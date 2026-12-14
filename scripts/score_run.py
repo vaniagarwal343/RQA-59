@@ -32,6 +32,8 @@ def reported_cost(api: str, resp) -> tuple[float | None, str]:
     if api == "exa":
         return (resp.get("costDollars") or {}).get("total"), "reported"
     if api == "valyu":
+        if resp.get("total_deduction_dollars") is None and not resp.get("results"):
+            return 0.0, "no_results_per_result_pricing"   # Valyu bills per result and omits the field when none are returned
         return resp.get("total_deduction_dollars"), "reported"
     if api == "keenable":
         c = ((resp.get("usage") or {}).get("cost") or {}).get("amount")
@@ -44,7 +46,8 @@ def reported_cost(api: str, resp) -> tuple[float | None, str]:
     return None, "documented"
 
 
-DOCUMENTED = {"parallel": 0.005, "linkup": 0.005}
+DOCUMENTED = {"parallel": 0.005, "linkup": 0.005,
+              "perplexity": 0.005}   # Perplexity Search API: $5 per 1k requests, no cost in the response (docs read 2026-12-14)
 FIRECRAWL_USD_PER_CREDIT = 19 / 5000   # protocol D37: Hobby plan list price, $19/month for 5,000 credits (pricing effective 2026-09-04)
 _STUDY_SIDE = ("credit", "quota", "billing", "payment", "api key", "api_key", "unauthorized", "insufficient")
 
