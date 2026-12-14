@@ -412,7 +412,7 @@
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "empty results",
-   "decision": "a call that succeeds with no results (pilot: firecrawl_research 2/8 questions, HTTP 200 with data.web empty; valyu_academic 3/8, HTTP 206 'no_data_available') is a valid answer and scores 0 for that question; it is not a failure under D27 and is not re-run"
+   "decision": "a call that succeeds with no results (pilot: firecrawl_research 2/8 questions, HTTP 200 with data.web empty; valyu_academic 2/8 (and 3 results on a third), HTTP 206 'no_data_available') is a valid answer and scores 0 for that question; it is not a failure under D27 and is not re-run"
   },
   {
    "id": "D59",
