@@ -1,0 +1,7 @@
+{'subset': 'found', 'documents': 314, 'point_judgments': 2194, 'both_yes': 546, 'claude_only_yes': 188, 'codex_only_yes': 59, 'both_no': 1401, 'agreement': 0.8874, 'kappa': 0.7356, 'claude_yes': 734, 'codex_yes': 605}
+{'subset': 'handed_over', 'documents': 275, 'point_judgments': 1927, 'both_yes': 330, 'claude_only_yes': 172, 'codex_only_yes': 19, 'both_no': 1406, 'agreement': 0.9009, 'kappa': 0.7146, 'claude_yes': 502, 'codex_yes': 349}
+{'subset': 'all', 'documents': 589, 'point_judgments': 4121, 'both_yes': 876, 'claude_only_yes': 360, 'codex_only_yes': 78, 'both_no': 2807, 'agreement': 0.8937, 'kappa': 0.7293, 'claude_yes': 1236, 'codex_yes': 954}
+{'judge': 'claude', 'model': 'claude-opus-5-5', 'scope': 'all', 'documents': 5888, 'point_judgments': 41116, 'claimed_yes': 13414, 'quote_verified': 13069, 'quote_match': 0.9743}
+{'judge': 'claude', 'model': 'claude-opus-5-5', 'scope': 'sample', 'documents': 589, 'point_judgments': 4121, 'claimed_yes': 1269, 'quote_verified': 1236, 'quote_match': 0.974}
+{'judge': 'codex', 'model': 'gpt-6.1-terra', 'scope': 'sample', 'documents': 589, 'point_judgments': 4121, 'claimed_yes': 968, 'quote_verified': 954, 'quote_match': 0.9855}
+wrote /Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/results

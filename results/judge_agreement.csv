@@ -1,0 +1,4 @@
+subset,documents,point_judgments,both_yes,claude_only_yes,codex_only_yes,both_no,agreement,kappa,claude_yes,codex_yes
+found,314,2194,546,188,59,1401,0.8874,0.7356,734,605
+handed_over,275,1927,330,172,19,1406,0.9009,0.7146,502,349
+all,589,4121,876,360,78,2807,0.8937,0.7293,1236,954

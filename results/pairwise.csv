@@ -1,0 +1,46 @@
+a,b,diff_mean,ci_low,ci_high,verdict
+exa,exa_research,0.0013,-0.0396,0.0407,tie
+exa,firecrawl,0.1531,0.0983,0.2122,exa higher
+exa,firecrawl_research,0.14,0.0741,0.2117,exa higher
+exa,keenable,-0.0009,-0.0554,0.05,tie
+exa,linkup,0.1019,0.031,0.1755,exa higher
+exa,parallel,-0.0242,-0.0862,0.0372,tie
+exa,perplexity,-0.0063,-0.0589,0.0469,tie
+exa,valyu,0.1201,0.0603,0.1827,exa higher
+exa,valyu_academic,0.5121,0.4108,0.6095,exa higher
+exa_research,firecrawl,0.1518,0.0881,0.2171,exa_research higher
+exa_research,firecrawl_research,0.1387,0.0636,0.2193,exa_research higher
+exa_research,keenable,-0.0022,-0.0651,0.0607,tie
+exa_research,linkup,0.1006,0.0222,0.1797,exa_research higher
+exa_research,parallel,-0.0255,-0.0988,0.0497,tie
+exa_research,perplexity,-0.0076,-0.0634,0.0471,tie
+exa_research,valyu,0.1187,0.0483,0.1924,exa_research higher
+exa_research,valyu_academic,0.5108,0.4089,0.6079,exa_research higher
+firecrawl,firecrawl_research,-0.0131,-0.0882,0.0624,tie
+firecrawl,keenable,-0.154,-0.2245,-0.0849,keenable higher
+firecrawl,linkup,-0.0512,-0.1323,0.0384,tie
+firecrawl,parallel,-0.1773,-0.247,-0.111,parallel higher
+firecrawl,perplexity,-0.1594,-0.2272,-0.0961,perplexity higher
+firecrawl,valyu,-0.0331,-0.0996,0.0342,tie
+firecrawl,valyu_academic,0.359,0.2576,0.457,firecrawl higher
+firecrawl_research,keenable,-0.1409,-0.2195,-0.0676,keenable higher
+firecrawl_research,linkup,-0.0381,-0.132,0.0556,tie
+firecrawl_research,parallel,-0.1642,-0.2506,-0.0833,parallel higher
+firecrawl_research,perplexity,-0.1463,-0.2309,-0.0617,perplexity higher
+firecrawl_research,valyu,-0.02,-0.109,0.0698,tie
+firecrawl_research,valyu_academic,0.3721,0.2527,0.4865,firecrawl_research higher
+keenable,linkup,0.1028,0.0309,0.1789,keenable higher
+keenable,parallel,-0.0233,-0.0799,0.0326,tie
+keenable,perplexity,-0.0053,-0.0618,0.0506,tie
+keenable,valyu,0.121,0.0642,0.1818,keenable higher
+keenable,valyu_academic,0.513,0.4185,0.6067,keenable higher
+linkup,parallel,-0.1261,-0.199,-0.0596,parallel higher
+linkup,perplexity,-0.1082,-0.1831,-0.0368,perplexity higher
+linkup,valyu,0.0182,-0.0488,0.0857,tie
+linkup,valyu_academic,0.4102,0.2923,0.5248,linkup higher
+parallel,perplexity,0.018,-0.0441,0.081,tie
+parallel,valyu,0.1443,0.0806,0.2153,parallel higher
+parallel,valyu_academic,0.5363,0.4462,0.6276,parallel higher
+perplexity,valyu,0.1263,0.067,0.1881,perplexity higher
+perplexity,valyu_academic,0.5184,0.4207,0.6138,perplexity higher
+valyu,valyu_academic,0.3921,0.2902,0.4908,valyu higher

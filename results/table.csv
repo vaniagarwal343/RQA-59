@@ -1,0 +1,11 @@
+config,FOUND_mean,FOUND_ci_low,FOUND_ci_high,HANDED_OVER_mean,HANDED_OVER_ci_low,HANDED_OVER_ci_high,SURVEYS_KEPT_mean,SURVEYS_KEPT_ci_low,SURVEYS_KEPT_ci_high,failed_calls,results_returned_mean,kept_mean,distinct_papers_mean,chars_per_result_mean,latency_s_mean,latency_s_median,cost_per_call_usd,cost_source,credits_per_call_mean,fetch_failure_rate,share_questions_benchmark_page,share_questions_survey,removed_duplicate_per_list,removed_blocklist_leak_per_list,removed_question_verbatim_per_list,removed_survey_per_list
+exa,0.7031,0.6241,0.7802,0.6585,0.5746,0.7397,0.8741,0.8391,0.9067,0,10.0,6.22,5.66,2570.5,3.277,1.893,0.007,reported,,0.087,0.0,0.864,0.254,0.0,0.0,3.525
+exa_research,0.7018,0.6262,0.7715,0.664,0.5861,0.7387,0.8169,0.7668,0.8627,0,9.93,6.95,8.0,2580.6,1.057,0.719,0.007,reported,,0.0667,0.0,0.881,0.017,0.0,0.0,2.966
+valyu,0.583,0.4926,0.671,0.577,0.4902,0.6631,0.7826,0.7343,0.8291,0,5.0,3.0,2.61,14562.2,33.12,11.607,0.00282,reported,,0.0438,0.0,0.678,0.356,0.0,0.0,1.644
+valyu_academic,0.191,0.1209,0.2683,0.2471,0.1765,0.32,0.3751,0.2811,0.4699,0,4.32,2.22,3.36,5536.5,14.113,7.754,0.00135,no_results_per_result_pricing,,0.0101,0.0,0.576,0.966,0.0,0.0,1.136
+parallel,0.7273,0.6542,0.796,0.616,0.5392,0.6872,0.8576,0.8195,0.8932,0,9.98,5.93,4.34,1478.8,2.002,1.873,0.005,documented,,0.0547,0.0,0.898,0.373,0.0,0.0,3.678
+linkup,0.6012,0.5085,0.6899,0.5152,0.4304,0.5991,0.8334,0.7935,0.8725,0,10.0,4.51,2.46,2132.5,2.148,1.78,0.005,documented,,0.0545,0.0,0.983,0.356,0.0,0.0,5.136
+keenable,0.704,0.6268,0.775,0.715,0.6451,0.7812,0.8449,0.8066,0.8821,0,10.0,5.69,4.98,3009.9,1.272,0.922,0.004,reported,,0.0792,0.0,0.78,1.441,0.0,0.0,2.864
+firecrawl,0.55,0.4621,0.6345,0.1697,0.1166,0.2273,0.7488,0.6802,0.8136,0,10.0,4.05,2.05,482.2,5.555,4.966,0.0076,reported_credits_x_documented_rate,2.0,0.0716,0.0,0.949,0.051,0.0,0.0,5.898
+firecrawl_research,0.5631,0.4677,0.656,0.1932,0.1452,0.2448,0.6431,0.5452,0.7353,0,8.59,5.03,4.0,387.2,5.4,4.764,0.00657,reported_credits_x_documented_rate,1.729,0.082,0.0,0.763,0.322,0.0,0.0,3.237
+perplexity,0.7093,0.6352,0.7798,0.7018,0.6288,0.7696,0.8632,0.8275,0.896,0,10.0,5.76,4.32,2173.4,2.016,0.615,0.005,documented,,0.0681,0.0,0.949,0.288,0.0,0.0,3.949

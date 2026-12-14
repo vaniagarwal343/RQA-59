@@ -1,0 +1,732 @@
+{
+ "tag": "main",
+ "set": "main",
+ "n_questions": 59,
+ "dropped_questions": [
+  "174539438341855715-s3"
+ ],
+ "configs": {
+  "exa": {
+   "FOUND": {
+    "mean": 0.7031,
+    "ci_low": 0.6241,
+    "ci_high": 0.7802
+   },
+   "HANDED_OVER": {
+    "mean": 0.6585,
+    "ci_low": 0.5746,
+    "ci_high": 0.7397
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8741,
+    "ci_low": 0.8391,
+    "ci_high": 0.9067
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 6.22,
+   "removed_per_list_mean": {
+    "duplicate": 0.254,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.525
+   },
+   "distinct_papers_mean": 5.66,
+   "chars_per_result_mean": 2570.5,
+   "latency_s_mean": 3.277,
+   "latency_s_median": 1.893,
+   "cost_per_call_usd": 0.007,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.087,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.864
+  },
+  "exa_research": {
+   "FOUND": {
+    "mean": 0.7018,
+    "ci_low": 0.6262,
+    "ci_high": 0.7715
+   },
+   "HANDED_OVER": {
+    "mean": 0.664,
+    "ci_low": 0.5861,
+    "ci_high": 0.7387
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8169,
+    "ci_low": 0.7668,
+    "ci_high": 0.8627
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 9.93,
+   "kept_mean": 6.95,
+   "removed_per_list_mean": {
+    "duplicate": 0.017,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 2.966
+   },
+   "distinct_papers_mean": 8.0,
+   "chars_per_result_mean": 2580.6,
+   "latency_s_mean": 1.057,
+   "latency_s_median": 0.719,
+   "cost_per_call_usd": 0.007,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0667,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.881
+  },
+  "valyu": {
+   "FOUND": {
+    "mean": 0.583,
+    "ci_low": 0.4926,
+    "ci_high": 0.671
+   },
+   "HANDED_OVER": {
+    "mean": 0.577,
+    "ci_low": 0.4902,
+    "ci_high": 0.6631
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.7826,
+    "ci_low": 0.7343,
+    "ci_high": 0.8291
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 5.0,
+   "kept_mean": 3.0,
+   "removed_per_list_mean": {
+    "duplicate": 0.356,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 1.644
+   },
+   "distinct_papers_mean": 2.61,
+   "chars_per_result_mean": 14562.2,
+   "latency_s_mean": 33.12,
+   "latency_s_median": 11.607,
+   "cost_per_call_usd": 0.00282,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0438,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.678
+  },
+  "valyu_academic": {
+   "FOUND": {
+    "mean": 0.191,
+    "ci_low": 0.1209,
+    "ci_high": 0.2683
+   },
+   "HANDED_OVER": {
+    "mean": 0.2471,
+    "ci_low": 0.1765,
+    "ci_high": 0.32
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.3751,
+    "ci_low": 0.2811,
+    "ci_high": 0.4699
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 4.32,
+   "kept_mean": 2.22,
+   "removed_per_list_mean": {
+    "duplicate": 0.966,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 1.136
+   },
+   "distinct_papers_mean": 3.36,
+   "chars_per_result_mean": 5536.5,
+   "latency_s_mean": 14.113,
+   "latency_s_median": 7.754,
+   "cost_per_call_usd": 0.00135,
+   "cost_source": "no_results_per_result_pricing",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0101,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.576
+  },
+  "parallel": {
+   "FOUND": {
+    "mean": 0.7273,
+    "ci_low": 0.6542,
+    "ci_high": 0.796
+   },
+   "HANDED_OVER": {
+    "mean": 0.616,
+    "ci_low": 0.5392,
+    "ci_high": 0.6872
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8576,
+    "ci_low": 0.8195,
+    "ci_high": 0.8932
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 9.98,
+   "kept_mean": 5.93,
+   "removed_per_list_mean": {
+    "duplicate": 0.373,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.678
+   },
+   "distinct_papers_mean": 4.34,
+   "chars_per_result_mean": 1478.8,
+   "latency_s_mean": 2.002,
+   "latency_s_median": 1.873,
+   "cost_per_call_usd": 0.005,
+   "cost_source": "documented",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0547,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.898
+  },
+  "linkup": {
+   "FOUND": {
+    "mean": 0.6012,
+    "ci_low": 0.5085,
+    "ci_high": 0.6899
+   },
+   "HANDED_OVER": {
+    "mean": 0.5152,
+    "ci_low": 0.4304,
+    "ci_high": 0.5991
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8334,
+    "ci_low": 0.7935,
+    "ci_high": 0.8725
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 4.51,
+   "removed_per_list_mean": {
+    "duplicate": 0.356,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 5.136
+   },
+   "distinct_papers_mean": 2.46,
+   "chars_per_result_mean": 2132.5,
+   "latency_s_mean": 2.148,
+   "latency_s_median": 1.78,
+   "cost_per_call_usd": 0.005,
+   "cost_source": "documented",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0545,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.983
+  },
+  "keenable": {
+   "FOUND": {
+    "mean": 0.704,
+    "ci_low": 0.6268,
+    "ci_high": 0.775
+   },
+   "HANDED_OVER": {
+    "mean": 0.715,
+    "ci_low": 0.6451,
+    "ci_high": 0.7812
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8449,
+    "ci_low": 0.8066,
+    "ci_high": 0.8821
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 5.69,
+   "removed_per_list_mean": {
+    "duplicate": 1.441,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 2.864
+   },
+   "distinct_papers_mean": 4.98,
+   "chars_per_result_mean": 3009.9,
+   "latency_s_mean": 1.272,
+   "latency_s_median": 0.922,
+   "cost_per_call_usd": 0.004,
+   "cost_source": "reported",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0792,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.78
+  },
+  "firecrawl": {
+   "FOUND": {
+    "mean": 0.55,
+    "ci_low": 0.4621,
+    "ci_high": 0.6345
+   },
+   "HANDED_OVER": {
+    "mean": 0.1697,
+    "ci_low": 0.1166,
+    "ci_high": 0.2273
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.7488,
+    "ci_low": 0.6802,
+    "ci_high": 0.8136
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 4.05,
+   "removed_per_list_mean": {
+    "duplicate": 0.051,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 5.898
+   },
+   "distinct_papers_mean": 2.05,
+   "chars_per_result_mean": 482.2,
+   "latency_s_mean": 5.555,
+   "latency_s_median": 4.966,
+   "cost_per_call_usd": 0.0076,
+   "cost_source": "reported_credits_x_documented_rate",
+   "credits_per_call_mean": 2.0,
+   "fetch_failure_rate": 0.0716,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.949
+  },
+  "firecrawl_research": {
+   "FOUND": {
+    "mean": 0.5631,
+    "ci_low": 0.4677,
+    "ci_high": 0.656
+   },
+   "HANDED_OVER": {
+    "mean": 0.1932,
+    "ci_low": 0.1452,
+    "ci_high": 0.2448
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.6431,
+    "ci_low": 0.5452,
+    "ci_high": 0.7353
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 8.59,
+   "kept_mean": 5.03,
+   "removed_per_list_mean": {
+    "duplicate": 0.322,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.237
+   },
+   "distinct_papers_mean": 4.0,
+   "chars_per_result_mean": 387.2,
+   "latency_s_mean": 5.4,
+   "latency_s_median": 4.764,
+   "cost_per_call_usd": 0.00657,
+   "cost_source": "reported_credits_x_documented_rate",
+   "credits_per_call_mean": 1.729,
+   "fetch_failure_rate": 0.082,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.763
+  },
+  "perplexity": {
+   "FOUND": {
+    "mean": 0.7093,
+    "ci_low": 0.6352,
+    "ci_high": 0.7798
+   },
+   "HANDED_OVER": {
+    "mean": 0.7018,
+    "ci_low": 0.6288,
+    "ci_high": 0.7696
+   },
+   "SURVEYS_KEPT": {
+    "mean": 0.8632,
+    "ci_low": 0.8275,
+    "ci_high": 0.896
+   },
+   "failed_calls": 0,
+   "results_returned_mean": 10.0,
+   "kept_mean": 5.76,
+   "removed_per_list_mean": {
+    "duplicate": 0.288,
+    "blocklist_leak": 0.0,
+    "question_verbatim": 0.0,
+    "survey": 3.949
+   },
+   "distinct_papers_mean": 4.32,
+   "chars_per_result_mean": 2173.4,
+   "latency_s_mean": 2.016,
+   "latency_s_median": 0.615,
+   "cost_per_call_usd": 0.005,
+   "cost_source": "documented",
+   "credits_per_call_mean": null,
+   "fetch_failure_rate": 0.0681,
+   "share_questions_benchmark_page": 0.0,
+   "share_questions_survey": 0.949
+  }
+ },
+ "pairwise_FOUND": [
+  {
+   "a": "exa",
+   "b": "exa_research",
+   "diff_mean": 0.001311541565778854,
+   "ci_low": -0.03964891041162228,
+   "ci_high": 0.04065778853914447,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "firecrawl",
+   "diff_mean": 0.15310734463276837,
+   "ci_low": 0.09828490718321227,
+   "ci_high": 0.21216707021791767,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "firecrawl_research",
+   "diff_mean": 0.1400322841000807,
+   "ci_low": 0.07405165456012915,
+   "ci_high": 0.21166263115415657,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "keenable",
+   "diff_mean": -0.0009079903147699744,
+   "ci_low": -0.055387409200968525,
+   "ci_high": 0.05004035512510089,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "linkup",
+   "diff_mean": 0.10189669087974172,
+   "ci_low": 0.03097255851493139,
+   "ci_high": 0.17554479418886196,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "parallel",
+   "diff_mean": -0.02421307506053269,
+   "ci_low": -0.08615819209039549,
+   "ci_high": 0.037227602905569,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "perplexity",
+   "diff_mean": -0.006255044390637614,
+   "ci_low": -0.05891848264729622,
+   "ci_high": 0.04691283292978207,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa",
+   "b": "valyu",
+   "diff_mean": 0.12005649717514123,
+   "ci_low": 0.06033091202582728,
+   "ci_high": 0.1827078288942696,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa",
+   "b": "valyu_academic",
+   "diff_mean": 0.5121065375302664,
+   "ci_low": 0.41081517352703795,
+   "ci_high": 0.6094632768361582,
+   "verdict": "exa higher"
+  },
+  {
+   "a": "exa_research",
+   "b": "firecrawl",
+   "diff_mean": 0.1517958030669895,
+   "ci_low": 0.08805488297013721,
+   "ci_high": 0.21711057304277645,
+   "verdict": "exa_research higher"
+  },
+  {
+   "a": "exa_research",
+   "b": "firecrawl_research",
+   "diff_mean": 0.13872074253430186,
+   "ci_low": 0.0635593220338983,
+   "ci_high": 0.21933010492332525,
+   "verdict": "exa_research higher"
+  },
+  {
+   "a": "exa_research",
+   "b": "keenable",
+   "diff_mean": -0.0022195318805488294,
+   "ci_low": -0.0650726392251816,
+   "ci_high": 0.060734463276836154,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa_research",
+   "b": "linkup",
+   "diff_mean": 0.10058514931396287,
+   "ci_low": 0.022195318805488293,
+   "ci_high": 0.17968119451170297,
+   "verdict": "exa_research higher"
+  },
+  {
+   "a": "exa_research",
+   "b": "parallel",
+   "diff_mean": -0.025524616626311544,
+   "ci_low": -0.09876916868442293,
+   "ci_high": 0.04973769168684423,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa_research",
+   "b": "perplexity",
+   "diff_mean": -0.007566585956416468,
+   "ci_low": -0.06335754640839386,
+   "ci_high": 0.04711460855528652,
+   "verdict": "tie"
+  },
+  {
+   "a": "exa_research",
+   "b": "valyu",
+   "diff_mean": 0.11874495560936238,
+   "ci_low": 0.04832526230831316,
+   "ci_high": 0.19239305891848266,
+   "verdict": "exa_research higher"
+  },
+  {
+   "a": "exa_research",
+   "b": "valyu_academic",
+   "diff_mean": 0.5107949959644875,
+   "ci_low": 0.4088983050847458,
+   "ci_high": 0.607949959644875,
+   "verdict": "exa_research higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "firecrawl_research",
+   "diff_mean": -0.013075060532687652,
+   "ci_low": -0.0882364810330912,
+   "ci_high": 0.06244955609362389,
+   "verdict": "tie"
+  },
+  {
+   "a": "firecrawl",
+   "b": "keenable",
+   "diff_mean": -0.15401533494753833,
+   "ci_low": -0.2244955609362389,
+   "ci_high": -0.08486682808716707,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "linkup",
+   "diff_mean": -0.05121065375302664,
+   "ci_low": -0.13232445520581115,
+   "ci_high": 0.03843825665859563,
+   "verdict": "tie"
+  },
+  {
+   "a": "firecrawl",
+   "b": "parallel",
+   "diff_mean": -0.17732041969330106,
+   "ci_low": -0.24703389830508474,
+   "ci_high": -0.1110371267150928,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "perplexity",
+   "diff_mean": -0.15936238902340596,
+   "ci_low": -0.22715899919289748,
+   "ci_high": -0.09612590799031477,
+   "verdict": "perplexity higher"
+  },
+  {
+   "a": "firecrawl",
+   "b": "valyu",
+   "diff_mean": -0.033050847457627125,
+   "ci_low": -0.09963680387409202,
+   "ci_high": 0.03418079096045198,
+   "verdict": "tie"
+  },
+  {
+   "a": "firecrawl",
+   "b": "valyu_academic",
+   "diff_mean": 0.358999192897498,
+   "ci_low": 0.25756658595641646,
+   "ci_high": 0.45696125907990315,
+   "verdict": "firecrawl higher"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "keenable",
+   "diff_mean": -0.14094027441485069,
+   "ci_low": -0.21953188054882972,
+   "ci_high": -0.06759483454398708,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "linkup",
+   "diff_mean": -0.03813559322033899,
+   "ci_low": -0.13196125907990316,
+   "ci_high": 0.05558918482647295,
+   "verdict": "tie"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "parallel",
+   "diff_mean": -0.1642453591606134,
+   "ci_low": -0.2506053268765133,
+   "ci_high": -0.08333333333333333,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "perplexity",
+   "diff_mean": -0.14628732849071832,
+   "ci_low": -0.2309322033898305,
+   "ci_high": -0.06174334140435835,
+   "verdict": "perplexity higher"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "valyu",
+   "diff_mean": -0.019975786924939468,
+   "ci_low": -0.10895883777239708,
+   "ci_high": 0.06981436642453591,
+   "verdict": "tie"
+  },
+  {
+   "a": "firecrawl_research",
+   "b": "valyu_academic",
+   "diff_mean": 0.37207425343018563,
+   "ci_low": 0.25272397094430993,
+   "ci_high": 0.4864810330912026,
+   "verdict": "firecrawl_research higher"
+  },
+  {
+   "a": "keenable",
+   "b": "linkup",
+   "diff_mean": 0.1028046811945117,
+   "ci_low": 0.03087167070217917,
+   "ci_high": 0.17887409200968524,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "keenable",
+   "b": "parallel",
+   "diff_mean": -0.023305084745762716,
+   "ci_low": -0.07990314769975787,
+   "ci_high": 0.032586763518966895,
+   "verdict": "tie"
+  },
+  {
+   "a": "keenable",
+   "b": "perplexity",
+   "diff_mean": -0.005347054075867639,
+   "ci_low": -0.06184422921711059,
+   "ci_high": 0.050645682001614206,
+   "verdict": "tie"
+  },
+  {
+   "a": "keenable",
+   "b": "valyu",
+   "diff_mean": 0.12096448748991122,
+   "ci_low": 0.06416464891041163,
+   "ci_high": 0.1817998385794996,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "keenable",
+   "b": "valyu_academic",
+   "diff_mean": 0.5130145278450363,
+   "ci_low": 0.4184826472962066,
+   "ci_high": 0.6067393058918483,
+   "verdict": "keenable higher"
+  },
+  {
+   "a": "linkup",
+   "b": "parallel",
+   "diff_mean": -0.12610976594027443,
+   "ci_low": -0.1989507667473769,
+   "ci_high": -0.05962469733656174,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "linkup",
+   "b": "perplexity",
+   "diff_mean": -0.10815173527037933,
+   "ci_low": -0.18311138014527845,
+   "ci_high": -0.036824051654560125,
+   "verdict": "perplexity higher"
+  },
+  {
+   "a": "linkup",
+   "b": "valyu",
+   "diff_mean": 0.018159806295399518,
+   "ci_low": -0.04882970137207424,
+   "ci_high": 0.08565375302663439,
+   "verdict": "tie"
+  },
+  {
+   "a": "linkup",
+   "b": "valyu_academic",
+   "diff_mean": 0.4102098466505246,
+   "ci_low": 0.29227199354318,
+   "ci_high": 0.524818401937046,
+   "verdict": "linkup higher"
+  },
+  {
+   "a": "parallel",
+   "b": "perplexity",
+   "diff_mean": 0.017958030669895077,
+   "ci_low": -0.04408797417271994,
+   "ci_high": 0.08101291364003228,
+   "verdict": "tie"
+  },
+  {
+   "a": "parallel",
+   "b": "valyu",
+   "diff_mean": 0.14426957223567394,
+   "ci_low": 0.08060936238902341,
+   "ci_high": 0.21529459241323648,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "parallel",
+   "b": "valyu_academic",
+   "diff_mean": 0.5363196125907991,
+   "ci_low": 0.446226795803067,
+   "ci_high": 0.6276230831315577,
+   "verdict": "parallel higher"
+  },
+  {
+   "a": "perplexity",
+   "b": "valyu",
+   "diff_mean": 0.12631154156577887,
+   "ci_low": 0.06698950766747377,
+   "ci_high": 0.1880548829701372,
+   "verdict": "perplexity higher"
+  },
+  {
+   "a": "perplexity",
+   "b": "valyu_academic",
+   "diff_mean": 0.518361581920904,
+   "ci_low": 0.42070217917675545,
+   "ci_high": 0.6138014527845036,
+   "verdict": "perplexity higher"
+  },
+  {
+   "a": "valyu",
+   "b": "valyu_academic",
+   "diff_mean": 0.3920500403551251,
+   "ci_low": 0.2901533494753834,
+   "ci_high": 0.490819209039548,
+   "verdict": "valyu higher"
+  }
+ ]
+}

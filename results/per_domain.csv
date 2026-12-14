@@ -1,0 +1,71 @@
+config,domain,n_questions,FOUND_mean
+exa,Business & Economics,9,0.6819
+exa,Engineering,8,0.7664
+exa,Health Sciences & Medicine,8,0.6518
+exa,Humanities & Arts,8,0.8028
+exa,Life & Earth Sciences,8,0.7478
+exa,Physical & Theoretical Sciences,9,0.668
+exa,Social Sciences,9,0.6204
+exa_research,Business & Economics,9,0.6415
+exa_research,Engineering,8,0.7329
+exa_research,Health Sciences & Medicine,8,0.6674
+exa_research,Humanities & Arts,8,0.7173
+exa_research,Life & Earth Sciences,8,0.8348
+exa_research,Physical & Theoretical Sciences,9,0.668
+exa_research,Social Sciences,9,0.6667
+valyu,Business & Economics,9,0.6151
+valyu,Engineering,8,0.686
+valyu,Health Sciences & Medicine,8,0.5714
+valyu,Humanities & Arts,8,0.6205
+valyu,Life & Earth Sciences,8,0.5997
+valyu,Physical & Theoretical Sciences,9,0.5172
+valyu,Social Sciences,9,0.4874
+valyu_academic,Business & Economics,9,0.1296
+valyu_academic,Engineering,8,0.0208
+valyu_academic,Health Sciences & Medicine,8,0.1987
+valyu_academic,Humanities & Arts,8,0.2812
+valyu_academic,Life & Earth Sciences,8,0.2812
+valyu_academic,Physical & Theoretical Sciences,9,0.2083
+valyu_academic,Social Sciences,9,0.2189
+parallel,Business & Economics,9,0.7698
+parallel,Engineering,8,0.8758
+parallel,Health Sciences & Medicine,8,0.6808
+parallel,Humanities & Arts,8,0.808
+parallel,Life & Earth Sciences,8,0.7299
+parallel,Physical & Theoretical Sciences,9,0.6422
+parallel,Social Sciences,9,0.6052
+linkup,Business & Economics,9,0.5516
+linkup,Engineering,8,0.7143
+linkup,Health Sciences & Medicine,8,0.5692
+linkup,Humanities & Arts,8,0.7924
+linkup,Life & Earth Sciences,8,0.4301
+linkup,Physical & Theoretical Sciences,9,0.6283
+linkup,Social Sciences,9,0.5337
+keenable,Business & Economics,9,0.7103
+keenable,Engineering,8,0.8914
+keenable,Health Sciences & Medicine,8,0.6027
+keenable,Humanities & Arts,8,0.7507
+keenable,Life & Earth Sciences,8,0.747
+keenable,Physical & Theoretical Sciences,9,0.6283
+keenable,Social Sciences,9,0.6171
+firecrawl,Business & Economics,9,0.6309
+firecrawl,Engineering,8,0.4993
+firecrawl,Health Sciences & Medicine,8,0.5714
+firecrawl,Humanities & Arts,8,0.6548
+firecrawl,Life & Earth Sciences,8,0.6205
+firecrawl,Physical & Theoretical Sciences,9,0.4947
+firecrawl,Social Sciences,9,0.3944
+firecrawl_research,Business & Economics,9,0.631
+firecrawl_research,Engineering,8,0.6808
+firecrawl_research,Health Sciences & Medicine,8,0.4933
+firecrawl_research,Humanities & Arts,8,0.3854
+firecrawl_research,Life & Earth Sciences,8,0.5915
+firecrawl_research,Physical & Theoretical Sciences,9,0.5774
+firecrawl_research,Social Sciences,9,0.5708
+perplexity,Business & Economics,9,0.793
+perplexity,Engineering,8,0.8185
+perplexity,Health Sciences & Medicine,8,0.6027
+perplexity,Humanities & Arts,8,0.7894
+perplexity,Life & Earth Sciences,8,0.7135
+perplexity,Physical & Theoretical Sciences,9,0.6005
+perplexity,Social Sciences,9,0.6574
