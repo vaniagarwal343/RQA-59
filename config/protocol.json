@@ -1,0 +1,404 @@
+{
+ "_doc": "Every design decision taken before the freeze, in order. D01-D30 are RQA-50's and D31-D41 RQA-99's (named RQA-100 at the time); they carry over unchanged unless a later entry says otherwise (commits they cite are those studies' repositories). D42 on are RQA-60's. decided_by: user = the study owner chose it when asked; implementation = an engineering detail with no expected effect on scores. After the freeze, changes go in AMENDMENTS.md instead.",
+ "decisions": [
+  {
+   "id": "D01",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "seed",
+   "decision": "20261211, committed before any draw (commit 3c05143)"
+  },
+  {
+   "id": "D02",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "judges",
+   "decision": "main judge claude-opus-5-5 at effort high (claude CLI); second judge gpt-6.1-terra at effort high (codex CLI)",
+   "note": "the first choice for the second judge, gpt-6.2-astra, is not in the Codex catalog of the ChatGPT login used"
+  },
+  {
+   "id": "D03",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "judge isolation",
+   "decision": "judges run with no tools, no MCP servers, no web search, no user config, plugins, hooks, skills or memory, in empty temporary folders; any judgment whose event log shows a tool call is void"
+  },
+  {
+   "id": "D04",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "commercial ties",
+   "decision": "investors shared between the judges' makers and the vendors do not count as a commercial tie"
+  },
+  {
+   "id": "D05",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "tagging calls",
+   "decision": "one tagging call per question; the tagger sees the question and the item text only, never ResearchQA's type labels or citation metadata"
+  },
+  {
+   "id": "D06",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "tagging: depth, organization and quality wording",
+   "decision": "ignored; the item is judged on the claim inside it"
+  },
+  {
+   "id": "D07",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "tagging: unnamed citations",
+   "decision": "an item asking to cite, reference or refer to studies without naming a work is not checkable, even when it states a finding; an item asking to summarize, mention or report studies showing X is judged on X"
+  },
+  {
+   "id": "D08",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "tagging: whole-question restatements",
+   "decision": "not checkable when depth, organization or quality wording wraps a restatement of the whole question; restatements without such wording stay checkable"
+  },
+  {
+   "id": "D09",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "endpoints",
+   "decision": "plain search endpoints only; deep-research endpoints reconsidered and rejected"
+  },
+  {
+   "id": "D10",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Exa contents",
+   "decision": "contents.highlights requested: Exa's default returns no page text, which would make its HANDED_OVER zero by construction; highlights return the same results at the same price. Exa is the one config with a non-default setting"
+  },
+  {
+   "id": "D11",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Valyu result count",
+   "decision": "Valyu's default (5 results, relevance threshold 0.5) kept, as for every config"
+  },
+  {
+   "id": "D12",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Valyu exclusions",
+   "decision": "no exclusions sent: any arXiv path in excluded_sources made Valyu return 0 results, unrelated papers included; with included_sources ['academic'] Valyu returned no web pages, so the benchmark paper is the only leak possible and is dropped in processing"
+  },
+  {
+   "id": "D13",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Parallel request shape",
+   "decision": "objective = question and search_queries = [question], although Parallel's docs advise against sending the raw question in both; search queries over 200 characters are truncated by the API with a warning (1 of the 58 questions, 201 characters)"
+  },
+  {
+   "id": "D14",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Parallel exclusions",
+   "decision": "Parallel matches exclusions at path-segment boundaries, so versioned arXiv URLs and the TACL PDF can get through; accepted and caught in processing"
+  },
+  {
+   "id": "D15",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Linkup depth",
+   "decision": "fast: depth has no API default and the docs call fast 'the recommended default for most agentic applications'"
+  },
+  {
+   "id": "D16",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "Keenable exclusions",
+   "decision": "whole hosts only (cylumn.com); path entries are rejected with HTTP 400; the rest is caught in processing"
+  },
+  {
+   "id": "D17",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "blocklist entry",
+   "decision": "alphaxiv.org/benchmarks/university-of-pennsylvania/researchqa (HTTP 404) replaced by alphaxiv.org/abs/2509.00496"
+  },
+  {
+   "id": "D18",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "blocklist in processing",
+   "decision": "processing step 2 also drops any copy of the ResearchQA paper, matched by its arXiv id, its DOIs (10.48550/arxiv.2509.00496, 10.1162/tacl.a.732), its OpenAlex work or its exact title"
+  },
+  {
+   "id": "D19",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "page fetcher",
+   "decision": "Serper's scrape endpoint fetches every page (replacing the brief's plain-HTTP fetcher): plain HTTP read 59% of real result URLs, blocked by NCBI reCAPTCHA and publisher bot checks; Serper read 42 of the 45 it missed. To disclose: a commercial scraping service that gets past bot checks and does not apply robots.txt; Serper also sells search but is not one of the five vendors"
+  },
+  {
+   "id": "D20",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "fetch scope",
+   "decision": "only the URL the API returned is fetched (redirects followed); no PDF or other links are followed"
+  },
+  {
+   "id": "D21",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "items naming a work",
+   "decision": "supported only by the named work itself; another document making the same claim does not count; the judge quotes the work's title"
+  },
+  {
+   "id": "D22",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "survey filter scope",
+   "decision": "applies to every document, papers and web pages: the headline counts research one could cite. In the pilot it removed 159 of 332 results (82 papers, 77 web pages)"
+  },
+  {
+   "id": "D23",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "support judging: example lists",
+   "decision": "a point listing examples (such as, e.g., for example, including, like) is supported without every example being stated; anything else the point asks for must all be stated"
+  },
+  {
+   "id": "D24",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "verbatim-question filter",
+   "decision": "applies to the fetched text and to the API's own text"
+  },
+  {
+   "id": "D25",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "long documents",
+   "decision": "documents over 200,000 characters are judged in parts with a 2,000-character overlap; a point is supported if any part supports it"
+  },
+  {
+   "id": "D26",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "judge leniency",
+   "decision": "support prompt kept as is: in the pilot Claude said supported about 15% more often than Codex (agreement 89%, kappa 0.76); the owner marked all 20 spot-checked judgments right"
+  },
+  {
+   "id": "D27",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "failed calls",
+   "decision": "a call that fails on the vendor's side after 3 retries scores 0 for that question; a failure on the study's side (key, credits, quota) is fixed and the call re-run the same day"
+  },
+  {
+   "id": "D28",
+   "date": "2026-12-11",
+   "decided_by": "user",
+   "topic": "blindness",
+   "decision": "per-vendor pilot scores were withheld from the owner until the freeze"
+  },
+  {
+   "id": "D29",
+   "date": "2026-12-11",
+   "decided_by": "implementation",
+   "topic": "main-run question order",
+   "decision": "the 50 main questions are run and judged in a seeded shuffled order, so STOP 3's first 10 questions are a random mix of domains"
+  },
+  {
+   "id": "D30",
+   "date": "2026-12-11",
+   "decided_by": "implementation",
+   "topic": "DOIs in publisher URLs",
+   "decision": "every reading of a DOI embedded in a URL is tried against OpenAlex, longest first; an unresolved DOI keeps its longest reading so different papers never merge (fix after the pilot showed multi-slash DOIs cut short)"
+  },
+  {
+   "id": "D31",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "study scope",
+   "decision": "RQA-100 reruns RQA-50's method with 100 new main questions and Firecrawl's search endpoint added as a sixth API"
+  },
+  {
+   "id": "D32",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "seed",
+   "decision": "RQA-50's seed (20261211) is reused, so each domain's shuffled order is RQA-50's"
+  },
+  {
+   "id": "D33",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "question exclusions",
+   "decision": "RQA-50's 58 questions (main 50 and pilot 8, config/excluded_rqa50.json) are removed from each domain's order before the walk, so the draw continues past them; main quota 100 and pilot quota 8, split by RQA-50's rule"
+  },
+  {
+   "id": "D34",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "Firecrawl request",
+   "decision": "POST /v2/search with query = question and every other setting at the API default (limit 10, web source, no scrape), as for every config"
+  },
+  {
+   "id": "D35",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "Firecrawl contents",
+   "decision": "default kept: results carry only a ~160-190 character description and no page text. Unlike Exa (D10), no change is made; pages are still fetched by the Serper scraper (D19), so the short text mainly lowers HANDED_OVER"
+  },
+  {
+   "id": "D36",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "Firecrawl exclusions",
+   "decision": "none sent: excludeDomains takes hostnames only; the ResearchQA paper and pages are caught in processing step 2 (D18)"
+  },
+  {
+   "id": "D37",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "Firecrawl cost",
+   "decision": "the study runs on Firecrawl's free plan with credits given by the vendor; for comparability with the other APIs, cost is the credits each call reports (creditsUsed) times the list price of the cheapest paid plan that covers the study: Hobby, $19/month for 5,000 credits = $0.0038 per credit, monthly billing (firecrawl.dev/pricing, effective 2026-09-04, read 2026-12-13); a 10-result call costs 2 credits = $0.0076"
+  },
+  {
+   "id": "D38",
+   "date": "2026-12-13",
+   "decided_by": "implementation",
+   "topic": "main-run question order",
+   "decision": "D29's seeded shuffled order applies to RQA-100's 100 main questions"
+  },
+  {
+   "id": "D39",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "tagger refusal",
+   "decision": "question 174539439157202310-s4 (Social Sciences: ultrafine agrochemical particles and cardiovascular disease in farmworkers) is skipped: the tagger's call was refused 4 times by Opus 5.5's safety filter. It is rejected where the walk meets it, untagged, and the walk continues (config/skipped_questions.json). This one question only, not a general rule: any other refusal stops the draw for the owner to decide"
+  },
+  {
+   "id": "D40",
+   "date": "2026-12-13",
+   "decided_by": "implementation",
+   "topic": "cache writes",
+   "decision": "each cache write (tags, fetches, judgments, search records) uses its own temporary file name: in the pilot, two identical judgment units (the same document returned by two APIs) ran at once, shared one temporary file and crashed the judge run. No judgment, setting or score changes"
+  },
+  {
+   "id": "D41",
+   "date": "2026-12-13",
+   "decided_by": "user",
+   "topic": "checkpoints",
+   "decision": "STOP 2 (owner's approval of settings after the pilot) and STOP 3 (pause after the main run's first 10 questions) are waived by the owner's instruction: the main run starts as soon as the pilot completes. It starts only if the pilot passes mechanical checks: all 48 search calls ok, every list processed, both judges complete with no void judgment. A failed check, a study-side failure or a safety refusal stops the run for the owner"
+  },
+  {
+   "id": "D42",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "study scope",
+   "decision": "RQA-60 reruns RQA-99's method on 60 new main questions (plus 8 pilot) with every arm's settings recorded: RQA-99 ran Exa and Valyu with research filters and Firecrawl without its own, so its configs were not like-for-like"
+  },
+  {
+   "id": "D43",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "arms",
+   "decision": "10 arms: exa, exa_research, valyu, valyu_academic, parallel, linkup, keenable, firecrawl, firecrawl_research, perplexity. A vendor whose search endpoint has a built-in research/academic setting runs twice, at defaults and with that setting on, otherwise identical; every other vendor runs once at defaults. Exact requests in config/apis.json"
+  },
+  {
+   "id": "D44",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "research settings",
+   "decision": "exa_research: category 'publication' (the only scholarly value in Exa's enum on 2026-12-14). valyu_academic: included_sources ['academic'] (vendor-curated preset; search_type 'proprietary' not used). firecrawl_research: categories ['research'] (restricts web results to academic and research sites)",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D45",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "no research setting",
+   "decision": "Parallel (mode is speed/quality only), Linkup, Keenable and Perplexity's Search API have no built-in research or academic setting; domain lists one supplies do not count. Perplexity's Sonar search_mode 'academic' is not part of the Search API and Sonar Chat Completions ended 2026-09-27",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D46",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "Perplexity",
+   "decision": "Perplexity's Search API is added: POST /search with query = question and every other setting at the API default (max_results 10, search_type web)"
+  },
+  {
+   "id": "D47",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "Perplexity exclusions",
+   "decision": "none sent, as for Firecrawl (D36): search_domain_filter's path handling is undocumented; the ResearchQA paper and pages are caught in processing step 2 (D18)",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D48",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "Valyu exclusions",
+   "decision": "none sent in either Valyu arm (D12 kept for both, so the two arms differ only in included_sources)",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D49",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "Exa contents",
+   "decision": "contents.highlights requested in both Exa arms (D10 kept)",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D50",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "Firecrawl response",
+   "decision": "only data.web is read in both Firecrawl arms, as in RQA-99; Search Enrichment's data.additionalResults, if returned, is ignored",
+   "note": "proposed by the assistant, approved by the owner 2026-12-14"
+  },
+  {
+   "id": "D51",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "question count",
+   "decision": "60 main questions (owner's choice 2026-12-14), split as evenly as possible across the 7 domains (8 or 9 each); pilot 8"
+  },
+  {
+   "id": "D52",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "question exclusions",
+   "decision": "RQA-50's 58 and RQA-99's 108 drawn questions (config/excluded_prior.json) are removed from each domain's order before the walk; RQA-50's seed 20261211 is kept (D32), so the draw continues past both. D39's skipped question stays skipped"
+  },
+  {
+   "id": "D53",
+   "date": "2026-12-14",
+   "decided_by": "implementation",
+   "topic": "main-run question order",
+   "decision": "D29's seeded shuffled order applies to RQA-60's 60 main questions"
+  },
+  {
+   "id": "D54",
+   "date": "2026-12-14",
+   "decided_by": "implementation",
+   "topic": "fresh caches",
+   "decision": "RQA-99's page-fetch and judgment caches are not reused: every page is fetched and judged afresh. Tag and OpenAlex caches are reused (same tagger prompt and model; OpenAlex metadata)"
+  },
+  {
+   "id": "D55",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "checkpoints",
+   "decision": "the pilot (8 questions), STOP 2 (owner's approval of settings after the pilot, blind to per-arm scores) and STOP 3 (pause after the main run's first 10 questions) are kept; D41's waiver applied to RQA-99 only"
+  },
+  {
+   "id": "D56",
+   "date": "2026-12-14",
+   "decided_by": "user",
+   "topic": "credits",
+   "decision": "Serper and Firecrawl were topped up before the draw; every vendor's balance is checked before the pilot and the main run, and score_run refuses to score while any fetch failed for lack of credits (RQA-99 amendment 3, kept)"
+  }
+ ]
+}
