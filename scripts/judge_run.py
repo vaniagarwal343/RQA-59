@@ -34,7 +34,8 @@ def main() -> int:
     question = {r["id"]: r["query"] for r in load_test()}
     units = pipeline.judgment_units(pipeline.load_processed(args.tag))
     if args.first:
-        order = json.loads((pipeline.RUNS / args.tag / "run_meta.json").read_text())["questions"][:args.first]
+        gone = pipeline.dropped(args.tag)   # same selection as score_run: drop first, then take the first N
+        order = [q for q in json.loads((pipeline.RUNS / args.tag / "run_meta.json").read_text())["questions"] if q not in gone][:args.first]
         units = {q: v for q, v in units.items() if q in set(order)}
     flat = [(qid, u) for qid in sorted(units) for u in sorted(units[qid], key=lambda u: (u["kind"], u["key"]))]
     if args.sample < 1.0:

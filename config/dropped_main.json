@@ -1,4 +1,13 @@
 {
  "_doc": "Main-run questions dropped for every arm after the freeze, each by an amendment in AMENDMENTS.md. Never judged or scored.",
- "questions": []
+ "questions": [
+  {
+   "id": "174539438341855715-s3",
+   "general_domain": "Life & Earth Sciences",
+   "query": "How do the coronavirus spike glycoproteins facilitate the entry of SARS-CoV-2 into host cells?",
+   "date": "2026-12-14",
+   "amendment": 2,
+   "reason": "Opus 5.5's safety filter refused the main judge's survey call 4 times for a document in one of the question's Firecrawl result lists; dropped for all arms by the owner's decision, before any main-run score existed"
+  }
+ ]
 }

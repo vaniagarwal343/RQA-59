@@ -14,9 +14,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", required=True)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--skip-qid", action="append", default=[],
+                    help="leave this question unprocessed for now (a judge refusal awaiting the owner's decision)")
     args = ap.parse_args()
     ctx = pipeline.make_context()
-    recs = list(pipeline.raw_records(args.tag))
+    recs = [r for r in pipeline.raw_records(args.tag) if r["qid"] not in args.skip_qid]
 
     def run(rec):
         path = pipeline.processed_path(args.tag, rec["qid"], rec["api"])

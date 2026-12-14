@@ -1,0 +1,516 @@
+174539434801611044-s6 exa {'survey': 1}
+174539434801611044-s6 exa_research {}
+174539434801611044-s6 firecrawl {'survey': 1}
+174539434801611044-s6 firecrawl_research {}
+174539434801611044-s6 keenable {'survey': 2, 'duplicate': 1}
+174539434801611044-s6 linkup {'survey': 1}
+174539434801611044-s6 parallel {}
+174539434801611044-s6 perplexity {}
+174539434801611044-s6 valyu {}
+174539434801611044-s6 valyu_academic {}
+174539434801611592-s6 exa {'survey': 1}
+174539434801611592-s6 exa_research {'survey': 1}
+174539434801611592-s6 firecrawl {'survey': 3}
+174539434801611592-s6 firecrawl_research {'survey': 2}
+174539434801611592-s6 keenable {'duplicate': 2, 'survey': 1}
+174539434801611592-s6 linkup {'survey': 2}
+174539434801611592-s6 parallel {'survey': 3}
+174539434801611592-s6 perplexity {'survey': 1}
+174539434801611592-s6 valyu {}
+174539434801611592-s6 valyu_academic {}
+174539434801879427-s5 exa {'survey': 10}
+174539434801879427-s5 exa_research {'survey': 9}
+174539434801879427-s5 firecrawl {'survey': 8}
+174539434801879427-s5 firecrawl_research {}
+174539434801879427-s5 keenable {'survey': 9, 'duplicate': 1}
+174539434801879427-s5 linkup {'survey': 9}
+174539434801879427-s5 parallel {'survey': 9}
+174539434801879427-s5 perplexity {'survey': 5}
+174539434801879427-s5 valyu {'survey': 3, 'duplicate': 1}
+174539434801879427-s5 valyu_academic {'duplicate': 1, 'survey': 1}
+174539434801879701-s3 exa {'survey': 1}
+174539434801879701-s3 exa_research {'survey': 1}
+174539434801879701-s3 firecrawl {'survey': 2}
+174539434801879701-s3 firecrawl_research {'survey': 4}
+174539434801879701-s3 keenable {'survey': 3}
+174539434801879701-s3 linkup {'survey': 2}
+174539434801879701-s3 parallel {'survey': 1}
+174539434801879701-s3 perplexity {'survey': 2}
+174539434801879701-s3 valyu {'survey': 1}
+174539434801879701-s3 valyu_academic {}
+174539434801909281-s1 exa {'survey': 8}
+174539434801909281-s1 exa_research {'survey': 5}
+174539434801909281-s1 firecrawl {'survey': 6}
+174539434801909281-s1 firecrawl_research {'survey': 4}
+174539434801909281-s1 keenable {'survey': 2}
+174539434801909281-s1 linkup {'survey': 10}
+174539434801909281-s1 parallel {'survey': 7}
+174539434801909281-s1 perplexity {'survey': 3}
+174539434801909281-s1 valyu {'survey': 5}
+174539434801909281-s1 valyu_academic {'duplicate': 1}
+174539434801976958-s21 exa {'survey': 2}
+174539434801976958-s21 exa_research {'survey': 2}
+174539434801976958-s21 firecrawl {'survey': 2}
+174539434801976958-s21 firecrawl_research {'survey': 2}
+174539434801976958-s21 keenable {'survey': 1}
+174539434801976958-s21 linkup {'survey': 10}
+174539434801976958-s21 parallel {'survey': 5}
+174539434801976958-s21 perplexity {'survey': 3}
+174539434801976958-s21 valyu {'survey': 2}
+174539434801976958-s21 valyu_academic {}
+174539434801976958-s42 exa {'survey': 5}
+174539434801976958-s42 exa_research {'survey': 1}
+174539434801976958-s42 firecrawl {'survey': 5}
+174539434801976958-s42 firecrawl_research {}
+174539434801976958-s42 keenable {'survey': 3}
+174539434801976958-s42 linkup {'survey': 5}
+174539434801976958-s42 parallel {'survey': 7}
+174539434801976958-s42 perplexity {'survey': 6}
+174539434801976958-s42 valyu {'survey': 2}
+174539434801976958-s42 valyu_academic {'duplicate': 2, 'survey': 1}
+174539434801978769-s30 exa {'survey': 1}
+174539434801978769-s30 exa_research {'survey': 2, 'duplicate': 1}
+174539434801978769-s30 firecrawl {'survey': 5}
+174539434801978769-s30 firecrawl_research {'survey': 2}
+174539434801978769-s30 keenable {'survey': 3, 'duplicate': 2}
+174539434801978769-s30 linkup {'survey': 6}
+174539434801978769-s30 parallel {'survey': 3, 'duplicate': 1}
+174539434801978769-s30 perplexity {'survey': 6}
+174539434801978769-s30 valyu {'survey': 2, 'duplicate': 1}
+174539434801978769-s30 valyu_academic {'survey': 1, 'duplicate': 2}
+174539434903294701-s3 exa {'survey': 2, 'duplicate': 1}
+174539434903294701-s3 exa_research {'survey': 1}
+174539434903294701-s3 firecrawl {'survey': 6}
+174539434903294701-s3 firecrawl_research {}
+174539434903294701-s3 keenable {'duplicate': 4}
+174539434903294701-s3 linkup {'survey': 6, 'duplicate': 1}
+174539434903294701-s3 parallel {'survey': 2, 'duplicate': 1}
+174539434903294701-s3 perplexity {'survey': 3}
+174539434903294701-s3 valyu {'duplicate': 1}
+174539434903294701-s3 valyu_academic {'survey': 4, 'duplicate': 1}
+174539434903853752-s17 exa {'survey': 2, 'duplicate': 1}
+174539434903853752-s17 exa_research {'survey': 2}
+174539434903853752-s17 firecrawl {'survey': 1}
+174539434903853752-s17 firecrawl_research {'survey': 2}
+174539434903853752-s17 keenable {'duplicate': 2}
+174539434903853752-s17 linkup {'survey': 3, 'duplicate': 1}
+174539434903853752-s17 parallel {'survey': 2}
+174539434903853752-s17 perplexity {'duplicate': 1}
+174539434903853752-s17 valyu {'survey': 1}
+174539434903853752-s17 valyu_academic {}
+174539435004075281-s13 exa {'survey': 8}
+174539435004075281-s13 exa_research {'survey': 8}
+174539435004075281-s13 firecrawl {'survey': 7}
+174539435004075281-s13 firecrawl_research {'survey': 8}
+174539435004075281-s13 keenable {'survey': 7}
+174539435004075281-s13 linkup {'survey': 10}
+174539435004075281-s13 parallel {'survey': 8}
+174539435004075281-s13 perplexity {'survey': 8}
+174539435004075281-s13 valyu {'survey': 4, 'duplicate': 1}
+174539435004075281-s13 valyu_academic {'survey': 3, 'duplicate': 1}
+174539435004902913-s2 exa {'survey': 6, 'duplicate': 1}
+174539435004902913-s2 exa_research {'survey': 5}
+174539435004902913-s2 firecrawl {'survey': 9}
+174539435004902913-s2 firecrawl_research {'survey': 9}
+174539435004902913-s2 keenable {'survey': 7}
+174539435004902913-s2 linkup {'survey': 9}
+174539435004902913-s2 parallel {'survey': 5}
+174539435004902913-s2 perplexity {'survey': 8}
+174539435004902913-s2 valyu {'survey': 4}
+174539435004902913-s2 valyu_academic {'duplicate': 1}
+174539435004945876-s6 exa {'survey': 3}
+174539435004945876-s6 exa_research {'survey': 1}
+174539435004945876-s6 firecrawl {'survey': 2}
+174539435004945876-s6 firecrawl_research {}
+174539435004945876-s6 keenable {}
+174539435004945876-s6 linkup {'survey': 2, 'duplicate': 2}
+174539435004945876-s6 parallel {'survey': 2}
+174539435004945876-s6 perplexity {'survey': 3}
+174539435004945876-s6 valyu {'survey': 1}
+174539435004945876-s6 valyu_academic {'survey': 1, 'duplicate': 2}
+174539435004949124-s4 exa {'survey': 10}
+174539435004949124-s4 exa_research {'survey': 10}
+174539435004949124-s4 firecrawl {'survey': 10}
+174539435004949124-s4 firecrawl_research {'survey': 10}
+174539435004949124-s4 keenable {'survey': 10}
+174539435004949124-s4 linkup {'survey': 10}
+174539435004949124-s4 parallel {'survey': 9, 'duplicate': 1}
+174539435004949124-s4 perplexity {'survey': 10}
+174539435004949124-s4 valyu {'survey': 5}
+174539435004949124-s4 valyu_academic {'survey': 5}
+174539435004975125-s1 exa {'survey': 2}
+174539435004975125-s1 exa_research {'survey': 2}
+174539435004975125-s1 firecrawl {}
+174539435004975125-s1 firecrawl_research {'survey': 2}
+174539435004975125-s1 keenable {'survey': 4, 'duplicate': 1}
+174539435004975125-s1 linkup {'survey': 2}
+174539435004975125-s1 parallel {'survey': 4}
+174539435004975125-s1 perplexity {'survey': 2}
+174539435004975125-s1 valyu {'duplicate': 1}
+174539435004975125-s1 valyu_academic {'survey': 1}
+174539435004975125-s9 exa {'duplicate': 1, 'survey': 1}
+174539435004975125-s9 exa_research {}
+174539435004975125-s9 firecrawl {'duplicate': 1}
+174539435004975125-s9 firecrawl_research {'duplicate': 2}
+174539435004975125-s9 keenable {'duplicate': 4}
+174539435004975125-s9 linkup {'duplicate': 1}
+174539435004975125-s9 parallel {'duplicate': 1}
+174539435004975125-s9 perplexity {'duplicate': 1, 'survey': 1}
+174539435004975125-s9 valyu {'duplicate': 1}
+174539435004975125-s9 valyu_academic {'duplicate': 2}
+174539435206492760-s9 exa {}
+174539435206492760-s9 exa_research {}
+174539435206492760-s9 firecrawl {'survey': 7}
+174539435206492760-s9 firecrawl_research {'survey': 3}
+174539435206492760-s9 keenable {'survey': 1, 'duplicate': 1}
+174539435206492760-s9 linkup {'survey': 1}
+174539435206492760-s9 parallel {'survey': 4}
+174539435206492760-s9 perplexity {'survey': 2}
+174539435206492760-s9 valyu {'survey': 2}
+174539435206492760-s9 valyu_academic {'duplicate': 1}
+174539435309846507-s21 exa {'survey': 7}
+174539435309846507-s21 exa_research {'survey': 2}
+174539435309846507-s21 firecrawl {'survey': 9}
+174539435309846507-s21 firecrawl_research {'survey': 5}
+174539435309846507-s21 keenable {'survey': 2, 'duplicate': 1}
+174539435309846507-s21 linkup {'survey': 9}
+174539435309846507-s21 parallel {'survey': 4, 'duplicate': 1}
+174539435309846507-s21 perplexity {'survey': 7}
+174539435309846507-s21 valyu {'survey': 3}
+174539435309846507-s21 valyu_academic {'survey': 2, 'duplicate': 1}
+174539435511671606-s2 exa {'survey': 4}
+174539435511671606-s2 exa_research {'survey': 2}
+174539435511671606-s2 firecrawl {'survey': 7}
+174539435511671606-s2 firecrawl_research {'survey': 2}
+174539435511671606-s2 keenable {'survey': 4, 'duplicate': 1}
+174539435511671606-s2 linkup {'survey': 7}
+174539435511671606-s2 parallel {'survey': 4}
+174539435511671606-s2 perplexity {'survey': 3}
+174539435511671606-s2 valyu {'survey': 3}
+174539435511671606-s2 valyu_academic {'duplicate': 1}
+174539435612595683-s6 exa {'survey': 3}
+174539435612595683-s6 exa_research {'survey': 2}
+174539435612595683-s6 firecrawl {'survey': 8}
+174539435612595683-s6 firecrawl_research {'survey': 1}
+174539435612595683-s6 keenable {'survey': 1}
+174539435612595683-s6 linkup {'survey': 8}
+174539435612595683-s6 parallel {'survey': 2}
+174539435612595683-s6 perplexity {'survey': 2}
+174539435612595683-s6 valyu {'duplicate': 1}
+174539435612595683-s6 valyu_academic {'duplicate': 2}
+174539435612731953-s4 exa {}
+174539435612731953-s4 exa_research {}
+174539435612731953-s4 firecrawl {'survey': 8}
+174539435612731953-s4 firecrawl_research {'survey': 1, 'duplicate': 1}
+174539435612731953-s4 keenable {'survey': 1, 'duplicate': 2}
+174539435612731953-s4 linkup {'survey': 3}
+174539435612731953-s4 parallel {'survey': 1}
+174539435612731953-s4 perplexity {'survey': 1}
+174539435612731953-s4 valyu {'duplicate': 1}
+174539435612731953-s4 valyu_academic {'duplicate': 1}
+174539435714019504-s14 exa {'survey': 1}
+174539435714019504-s14 exa_research {'survey': 2}
+174539435714019504-s14 firecrawl {'survey': 7}
+174539435714019504-s14 firecrawl_research {'duplicate': 2}
+174539435714019504-s14 keenable {}
+174539435714019504-s14 linkup {'survey': 2}
+174539435714019504-s14 parallel {'survey': 1}
+174539435714019504-s14 perplexity {'survey': 2}
+174539435714019504-s14 valyu {}
+174539435714019504-s14 valyu_academic {'duplicate': 2}
+174539435815404995-s18 exa {'survey': 1}
+174539435815404995-s18 exa_research {'survey': 2}
+174539435815404995-s18 firecrawl {'survey': 6}
+174539435815404995-s18 firecrawl_research {}
+174539435815404995-s18 keenable {'survey': 3}
+174539435815404995-s18 linkup {'survey': 5}
+174539435815404995-s18 parallel {'survey': 6}
+174539435815404995-s18 perplexity {'survey': 6}
+174539435815404995-s18 valyu {'survey': 3, 'duplicate': 1}
+174539435815404995-s18 valyu_academic {}
+174539435917587033-s5 exa {'survey': 1}
+174539435917587033-s5 exa_research {'survey': 1}
+174539435917587033-s5 firecrawl {'survey': 8}
+174539435917587033-s5 firecrawl_research {'survey': 3}
+174539435917587033-s5 keenable {'duplicate': 2}
+174539435917587033-s5 linkup {'survey': 4}
+174539435917587033-s5 parallel {'survey': 3}
+174539435917587033-s5 perplexity {'survey': 2}
+174539435917587033-s5 valyu {}
+174539435917587033-s5 valyu_academic {'survey': 1, 'duplicate': 1}
+174539436220394860-s13 exa {'survey': 9}
+174539436220394860-s13 exa_research {'survey': 9}
+174539436220394860-s13 firecrawl {'survey': 10}
+174539436220394860-s13 firecrawl_research {'survey': 7}
+174539436220394860-s13 keenable {'survey': 7, 'duplicate': 2}
+174539436220394860-s13 linkup {'survey': 10}
+174539436220394860-s13 parallel {'survey': 4}
+174539436220394860-s13 perplexity {'survey': 9}
+174539436220394860-s13 valyu {'survey': 5}
+174539436220394860-s13 valyu_academic {'survey': 3, 'duplicate': 1}
+174539436220606980-s5 exa {'survey': 8}
+174539436220606980-s5 exa_research {'survey': 7}
+174539436220606980-s5 firecrawl {'survey': 6}
+174539436220606980-s5 firecrawl_research {}
+174539436220606980-s5 keenable {'survey': 5, 'duplicate': 4}
+174539436220606980-s5 linkup {'survey': 8, 'duplicate': 1}
+174539436220606980-s5 parallel {'survey': 7}
+174539436220606980-s5 perplexity {'survey': 8, 'duplicate': 1}
+174539436220606980-s5 valyu {'survey': 4, 'duplicate': 1}
+174539436220606980-s5 valyu_academic {'survey': 2, 'duplicate': 1}
+174539436522336719-s2 exa {'duplicate': 1, 'survey': 6}
+174539436522336719-s2 exa_research {'survey': 6}
+174539436522336719-s2 firecrawl {'survey': 6}
+174539436522336719-s2 firecrawl_research {'duplicate': 4, 'survey': 3}
+174539436522336719-s2 keenable {'survey': 1, 'duplicate': 4}
+174539436522336719-s2 linkup {'survey': 7}
+174539436522336719-s2 parallel {'survey': 7}
+174539436522336719-s2 perplexity {'survey': 5, 'duplicate': 1}
+174539436522336719-s2 valyu {'survey': 1}
+174539436522336719-s2 valyu_academic {'survey': 3, 'duplicate': 1}
+174539436925661262-s9 exa {'survey': 2}
+174539436925661262-s9 exa_research {'survey': 4}
+174539436925661262-s9 firecrawl {'survey': 7}
+174539436925661262-s9 firecrawl_research {'survey': 6}
+174539436925661262-s9 keenable {'survey': 3, 'duplicate': 3}
+174539436925661262-s9 linkup {'survey': 2, 'duplicate': 1}
+174539436925661262-s9 parallel {'survey': 3, 'duplicate': 1}
+174539436925661262-s9 perplexity {'survey': 3}
+174539436925661262-s9 valyu {'survey': 2, 'duplicate': 1}
+174539436925661262-s9 valyu_academic {'survey': 3}
+174539437227861823-s8 exa {'survey': 3}
+174539437227861823-s8 exa_research {'survey': 5}
+174539437227861823-s8 firecrawl {'survey': 10}
+174539437227861823-s8 firecrawl_research {}
+174539437227861823-s8 keenable {}
+174539437227861823-s8 linkup {'survey': 6}
+174539437227861823-s8 parallel {'survey': 3}
+174539437227861823-s8 perplexity {'survey': 6}
+174539437227861823-s8 valyu {'survey': 1}
+174539437227861823-s8 valyu_academic {'survey': 2, 'duplicate': 1}
+174539437328597891-s13 exa {'survey': 3, 'duplicate': 1}
+174539437328597891-s13 exa_research {'survey': 3}
+174539437328597891-s13 firecrawl {'survey': 7, 'duplicate': 1}
+174539437328597891-s13 firecrawl_research {'survey': 3, 'duplicate': 1}
+174539437328597891-s13 keenable {'survey': 5, 'duplicate': 3}
+174539437328597891-s13 linkup {'survey': 2, 'duplicate': 1}
+174539437328597891-s13 parallel {'survey': 1, 'duplicate': 1}
+174539437328597891-s13 perplexity {'survey': 4, 'duplicate': 1}
+174539437328597891-s13 valyu {'survey': 1, 'duplicate': 3}
+174539437328597891-s13 valyu_academic {'survey': 3, 'duplicate': 2}
+174539437428869085-s0 exa {'survey': 1}
+174539437428869085-s0 exa_research {'survey': 1}
+174539437428869085-s0 firecrawl {'survey': 6}
+174539437428869085-s0 firecrawl_research {'survey': 1}
+174539437428869085-s0 keenable {'survey': 2, 'duplicate': 3}
+174539437428869085-s0 linkup {'duplicate': 1, 'survey': 2}
+174539437428869085-s0 parallel {'survey': 1, 'duplicate': 2}
+174539437428869085-s0 perplexity {'survey': 3, 'duplicate': 2}
+174539437428869085-s0 valyu {'survey': 1}
+174539437428869085-s0 valyu_academic {'survey': 1, 'duplicate': 2}
+174539437429494678-s15 exa {'survey': 3, 'duplicate': 1}
+174539437429494678-s15 exa_research {'survey': 2}
+174539437429494678-s15 firecrawl {'survey': 8}
+174539437429494678-s15 firecrawl_research {'survey': 2}
+174539437429494678-s15 keenable {'survey': 3, 'duplicate': 4}
+174539437429494678-s15 linkup {'survey': 4, 'duplicate': 2}
+174539437429494678-s15 parallel {'survey': 2, 'duplicate': 1}
+174539437429494678-s15 perplexity {'survey': 4, 'duplicate': 1}
+174539437429494678-s15 valyu {'survey': 1}
+174539437429494678-s15 valyu_academic {'survey': 1, 'duplicate': 2}
+174539437429693280-s5 exa {'survey': 5, 'duplicate': 1}
+174539437429693280-s5 exa_research {'survey': 9}
+174539437429693280-s5 firecrawl {'survey': 9}
+174539437429693280-s5 firecrawl_research {'survey': 6, 'duplicate': 1}
+174539437429693280-s5 keenable {'survey': 3, 'duplicate': 5}
+174539437429693280-s5 linkup {'survey': 5, 'duplicate': 4}
+174539437429693280-s5 parallel {'survey': 3, 'duplicate': 2}
+174539437429693280-s5 perplexity {'survey': 8, 'duplicate': 1}
+174539437429693280-s5 valyu {'survey': 3}
+174539437429693280-s5 valyu_academic {'survey': 3, 'duplicate': 2}
+174539437834087785-s8 exa {'duplicate': 1}
+174539437834087785-s8 exa_research {'survey': 1}
+174539437834087785-s8 firecrawl {'survey': 5}
+174539437834087785-s8 firecrawl_research {'survey': 3}
+174539437834087785-s8 keenable {'survey': 2, 'duplicate': 2}
+174539437834087785-s8 linkup {'survey': 2}
+174539437834087785-s8 parallel {}
+174539437834087785-s8 perplexity {'survey': 1}
+174539437834087785-s8 valyu {}
+174539437834087785-s8 valyu_academic {'survey': 2}
+174539437835049178-s15 exa {}
+174539437835049178-s15 exa_research {}
+174539437835049178-s15 firecrawl {}
+174539437835049178-s15 firecrawl_research {}
+174539437835049178-s15 keenable {'duplicate': 2}
+174539437835049178-s15 linkup {'survey': 1}
+174539437835049178-s15 parallel {'survey': 1}
+174539437835049178-s15 perplexity {'survey': 1}
+174539437835049178-s15 valyu {}
+174539437835049178-s15 valyu_academic {'duplicate': 1}
+174539437835215681-s0 exa {'survey': 2}
+174539437835215681-s0 exa_research {'survey': 3}
+174539437835215681-s0 firecrawl {'survey': 5}
+174539437835215681-s0 firecrawl_research {'survey': 5}
+174539437835215681-s0 keenable {'survey': 3}
+174539437835215681-s0 linkup {'survey': 5}
+174539437835215681-s0 parallel {'survey': 4}
+174539437835215681-s0 perplexity {'survey': 8}
+174539437835215681-s0 valyu {'survey': 1}
+174539437835215681-s0 valyu_academic {'duplicate': 1}
+174539437936814099-s1 exa {'survey': 7}
+174539437936814099-s1 exa_research {'survey': 5}
+174539437936814099-s1 firecrawl {'survey': 9}
+174539437936814099-s1 firecrawl_research {'survey': 10}
+174539437936814099-s1 keenable {'survey': 8}
+174539437936814099-s1 linkup {'survey': 5}
+174539437936814099-s1 parallel {'survey': 7}
+174539437936814099-s1 perplexity {'survey': 7}
+174539437936814099-s1 valyu {'survey': 4}
+174539437936814099-s1 valyu_academic {'survey': 1, 'duplicate': 2}
+174539437937237469-s6 exa {'survey': 4, 'duplicate': 1}
+174539437937237469-s6 exa_research {'survey': 3}
+174539437937237469-s6 firecrawl {'survey': 5}
+174539437937237469-s6 firecrawl_research {'survey': 6}
+174539437937237469-s6 keenable {'survey': 4, 'duplicate': 2}
+174539437937237469-s6 linkup {'survey': 8}
+174539437937237469-s6 parallel {'survey': 4}
+174539437937237469-s6 perplexity {'survey': 4}
+174539437937237469-s6 valyu {'survey': 2}
+174539437937237469-s6 valyu_academic {'survey': 2, 'duplicate': 1}
+174539437937529213-s11 exa {'survey': 2}
+174539437937529213-s11 exa_research {'survey': 2}
+174539437937529213-s11 firecrawl {'survey': 7}
+174539437937529213-s11 firecrawl_research {'survey': 2}
+174539437937529213-s11 keenable {'duplicate': 1}
+174539437937529213-s11 linkup {'survey': 1, 'duplicate': 1}
+174539437937529213-s11 parallel {}
+174539437937529213-s11 perplexity {'survey': 1}
+174539437937529213-s11 valyu {}
+174539437937529213-s11 valyu_academic {'duplicate': 1}
+174539438039515977-s9 exa {'survey': 6}
+174539438039515977-s9 exa_research {'survey': 5}
+174539438039515977-s9 firecrawl {'survey': 6}
+174539438039515977-s9 firecrawl_research {'survey': 6, 'duplicate': 2}
+174539438039515977-s9 keenable {'survey': 5}
+174539438039515977-s9 linkup {'survey': 10}
+174539438039515977-s9 parallel {'survey': 4, 'duplicate': 1}
+174539438039515977-s9 perplexity {'survey': 7}
+174539438039515977-s9 valyu {'survey': 2, 'duplicate': 1}
+174539438039515977-s9 valyu_academic {'duplicate': 1}
+174539438241204904-s4 exa {'survey': 1, 'duplicate': 1}
+174539438241204904-s4 exa_research {'survey': 1}
+174539438241204904-s4 firecrawl {'survey': 3}
+174539438241204904-s4 firecrawl_research {'survey': 1, 'duplicate': 1}
+174539438241204904-s4 keenable {'duplicate': 2, 'survey': 2}
+174539438241204904-s4 linkup {'survey': 2}
+174539438241204904-s4 parallel {'survey': 1}
+174539438241204904-s4 perplexity {'survey': 2}
+174539438241204904-s4 valyu {}
+174539438241204904-s4 valyu_academic {'survey': 1}
+174539438241471173-s5 exa {'survey': 8}
+174539438241471173-s5 exa_research {'survey': 5}
+174539438241471173-s5 firecrawl {'survey': 6}
+174539438241471173-s5 firecrawl_research {'survey': 6}
+174539438241471173-s5 keenable {'survey': 8}
+174539438241471173-s5 linkup {'survey': 8}
+174539438241471173-s5 parallel {'survey': 10}
+174539438241471173-s5 perplexity {'survey': 7}
+174539438241471173-s5 valyu {'survey': 2, 'duplicate': 1}
+174539438241471173-s5 valyu_academic {'duplicate': 1}
+174539438241471400-s19 exa {'survey': 2}
+174539438241471400-s19 exa_research {'survey': 2}
+174539438241471400-s19 firecrawl {'survey': 5}
+174539438241471400-s19 firecrawl_research {'survey': 3}
+174539438241471400-s19 keenable {'survey': 1, 'duplicate': 1}
+174539438241471400-s19 linkup {'duplicate': 1, 'survey': 3}
+174539438241471400-s19 parallel {'survey': 5}
+174539438241471400-s19 perplexity {'survey': 4}
+174539438241471400-s19 valyu {}
+174539438241471400-s19 valyu_academic {'duplicate': 1, 'survey': 2}
+174539438241473576-s10 exa {'survey': 3}
+174539438241473576-s10 exa_research {'survey': 1}
+174539438241473576-s10 firecrawl {'survey': 8}
+174539438241473576-s10 firecrawl_research {'survey': 7}
+174539438241473576-s10 keenable {'survey': 1, 'duplicate': 1}
+174539438241473576-s10 linkup {'survey': 4, 'duplicate': 1}
+174539438241473576-s10 parallel {'survey': 2, 'duplicate': 1}
+174539438241473576-s10 perplexity {'survey': 2}
+174539438241473576-s10 valyu {}
+174539438241473576-s10 valyu_academic {'duplicate': 1}
+174539438241475126-s13 exa {'survey': 7}
+174539438241475126-s13 exa_research {'survey': 3}
+174539438241475126-s13 firecrawl {'survey': 5}
+174539438241475126-s13 firecrawl_research {'survey': 2, 'duplicate': 2}
+174539438241475126-s13 keenable {'survey': 8}
+174539438241475126-s13 linkup {'survey': 7}
+174539438241475126-s13 parallel {'survey': 6}
+174539438241475126-s13 perplexity {'survey': 3, 'duplicate': 1}
+174539438241475126-s13 valyu {'survey': 5}
+174539438241475126-s13 valyu_academic {'survey': 3, 'duplicate': 1}
+174539438241478155-s7 exa {'survey': 8}
+174539438241478155-s7 exa_research {'survey': 4}
+174539438241478155-s7 firecrawl {'survey': 10}
+174539438241478155-s7 firecrawl_research {'survey': 8}
+174539438241478155-s7 keenable {'survey': 7, 'duplicate': 1}
+174539438241478155-s7 linkup {'survey': 10}
+174539438241478155-s7 parallel {'survey': 10}
+174539438241478155-s7 perplexity {'survey': 9}
+174539438241478155-s7 valyu {'survey': 5}
+174539438241478155-s7 valyu_academic {'duplicate': 1}
+174539438341744143-s10 exa {'survey': 8}
+174539438341744143-s10 exa_research {'survey': 3}
+174539438341744143-s10 firecrawl {'survey': 10}
+174539438341744143-s10 firecrawl_research {'survey': 7}
+174539438341744143-s10 keenable {'survey': 5, 'duplicate': 2}
+174539438341744143-s10 linkup {'survey': 7}
+174539438341744143-s10 parallel {'survey': 9}
+174539438341744143-s10 perplexity {'survey': 9}
+174539438341744143-s10 valyu {'survey': 5}
+174539438341744143-s10 valyu_academic {'duplicate': 1}
+174539438341855715-s3 exa {'survey': 6}
+174539438341855715-s3 exa_research {'survey': 9}
+Traceback (most recent call last):
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/scripts/process_run.py", line 41, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/scripts/process_run.py", line 35, in main
+    for qid, api, info in ex.map(run, recs):
+                          ^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Users/vaniagarwal/.local/share/uv/python/cpython-3.12.11-macos-aarch64-none/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/scripts/process_run.py", line 28, in run
+    out = process.process_list(rec["api"], rec["question"], rec["response"], ctx)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/process.py", line 144, in process_list
+    verdict = ctx.survey_judge({"key": d["key"], "title": title, "abstract": abstract, "abstract_source": src})
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/pipeline.py", line 48, in do_survey
+    return judge.survey(doc["title"], doc["abstract"], judge=survey_judge)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/judge.py", line 168, in survey
+    return _cached(cache / judge / f"survey-{key}.json", run)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/judge.py", line 100, in _cached
+    rec = fn()
+          ^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/judge.py", line 161, in run
+    res = j["call"](SURVEY_SYSTEM, prompt, SURVEY_SCHEMA)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/vaniagarwal/Desktop/vani/benchmarks vani/RQA-60/rqa60/claude_cli.py", line 181, in call
+    raise JudgeCallError(f"failed after {retries + 1} attempts: {last_err}")
+rqa60.claude_cli.JudgeCallError: failed after 4 attempts: CLI error result: API Error: Opus 5's safeguards flagged this message (https://www.anthropic.com/legal/aup). Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate biology tasks. Claude Code can't respond to this message with Opus 5.
+
+Try rephrasing the requ

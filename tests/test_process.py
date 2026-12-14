@@ -120,4 +120,4 @@ def test_judge_plus_keyword_records_all_reasons():
 def test_dropped_questions_only_apply_to_main():
     from rqa60 import pipeline
     assert pipeline.dropped("pilot") == set()
-    assert pipeline.dropped("main") == set()   # none yet
+    assert pipeline.dropped("main") == {"174539438341855715-s3"}
