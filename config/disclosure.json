@@ -1,13 +1,13 @@
 {
- "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-99); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md; Perplexity's account added for RQA-59 on 2026-12-14. Perplexity ties check made on 2026-12-15.",
+ "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, the previous study); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md; Perplexity's account added for RQA-59 on 2026-12-14. Perplexity ties check made on 2026-12-15.",
  "vendor_accounts": {
   "exa": "credits given by the vendor",
   "valyu": "credits given by the vendor",
   "parallel": "credits given by the vendor",
   "linkup": "credits given by the vendor",
   "keenable": "free monthly quota",
-  "firecrawl": "added to RQA-99 at Firecrawl's request (2026-12-13); free plan, with credits Firecrawl provided, topped up 2026-12-14",
-  "serper": "free quota, topped up by the owner (RQA-99 run and again on 2026-12-14 before RQA-59's draw); page fetcher, not a vendor under test",
+  "firecrawl": "added to the previous study at Firecrawl's request (2026-12-13); free plan, with credits Firecrawl provided, topped up 2026-12-14",
+  "serper": "free quota, topped up by the owner (during the previous study and again on 2026-12-14 before RQA-59's draw); page fetcher, not a vendor under test",
   "perplexity": "credits given by the vendor (owner, 2026-12-14)"
  },
  "judges": {

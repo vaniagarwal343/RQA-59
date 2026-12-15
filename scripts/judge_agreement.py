@@ -1,5 +1,5 @@
 """Judge agreement and quote-match for a judged run. Reporting only (added in
-RQA-50 as its amendment 2; part of RQA-99's code from the start): reads the
+RQA-50 as its amendment 2; part of the previous study's code from the start): reads the
 judgments already made and changes no judgment or score.
 
   judge_agreement.py --tag main --out results

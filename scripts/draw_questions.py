@@ -1,4 +1,4 @@
-"""Draw the RQA-59 questions, excluding RQA-50's 58 and RQA-99's 108 (tags each walked question on demand).
+"""Draw the RQA-59 questions, excluding RQA-50's 58 and the previous study's 108 (tags each walked question on demand).
 
 Writes config/questions.json and config/rubric_tags.json. Re-running reuses
 the tag cache (data/cache/tags), so the draw is reproducible from it.
@@ -23,7 +23,7 @@ def main() -> int:
     records = load_test()
     by_id = {r["id"]: r for r in records}
     prior = json.loads((CONFIG / "excluded_prior.json").read_text())
-    excluded = set(prior["rqa50"]["ids"]) | set(prior["rqa99"]["ids"])
+    excluded = set(prior["rqa50"]["ids"]) | set(prior["previous"]["ids"])
     skip = {x["id"]: x["reason"] for x in json.loads((CONFIG / "skipped_questions.json").read_text())["questions"]}
     p = draw.plan(records, seed, exclude=excluded)
     tag_records: dict[str, dict] = {}

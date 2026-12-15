@@ -2,7 +2,7 @@
 
 1. Each general_domain's question IDs are sorted, then shuffled with one
    random.Random(seed) stream, domains taken in sorted order. Questions
-   used by RQA-50 and RQA-99 are then removed from each order (same seed as RQA-50, so
+   used by RQA-50 and the previous study are then removed from each order (same seed as RQA-50, so
    the walk continues past them).
 2. Main quota: 60 split as evenly as possible across domains; the remainder
    goes to domains drawn from the same stream. Pilot quota: 8, same rule.

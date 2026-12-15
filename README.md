@@ -2,7 +2,7 @@
 
 How well do search APIs find the evidence behind answers to research questions? RQA-59 sends 59 research questions to seven search APIs (ten configurations) and measures how much of an expert answer each one's results can support.
 
-It follows RQA-99 with new questions and corrected settings. In RQA-99, Exa and Valyu were limited to academic sources while the other APIs, Firecrawl included, searched the whole web, so the comparison was not like-for-like. Here every vendor with a built-in research or academic setting runs twice, once at its defaults and once with that setting on. Perplexity's Search API is added.
+It follows a previous study with new questions and corrected settings. In that study, Exa and Valyu were limited to academic sources while the other APIs, Firecrawl included, searched the whole web, so the comparison was not like-for-like. Here every vendor with a built-in research or academic setting runs twice, once at its defaults and once with that setting on. Perplexity's Search API is added.
 
 The study was named RQA-60 until 2026-12-15, and the protocol and earlier amendments use that name. 60 questions were drawn and 59 scored; one was dropped before judging (amendment 2).
 
@@ -40,7 +40,7 @@ It measures retrieval coverage for research questions. It does not measure answe
 
 ## Method
 
-- **Questions.** 60 questions were drawn with a fixed seed (20261211) from the ResearchQA test split, 8 or 9 from each of its 7 domains. Every question used by RQA-50 (58) or RQA-99 (108) was excluded, so all are new. One was dropped before judging (amendment 2), leaving 59.
+- **Questions.** 60 questions were drawn with a fixed seed (20261211) from the ResearchQA test split, 8 or 9 from each of its 7 domains. Every question used by RQA-50 (58) or by the previous study (108) was excluded, so all are new. One was dropped before judging (amendment 2), leaving 59.
 - **Rubrics.** Each question comes with ResearchQA's expert-style rubric. A judge model tagged the rubric items a document could support as "checkable". A question needed at least 4 checkable items to be drawn; the median is 7.
 - **Arms.** Each arm is sent the raw question once, on the vendor's normal search endpoint. A vendor with a built-in research or academic setting runs as two arms, identical except for that setting. Linkup, Parallel, Keenable and Perplexity have no such setting (vendor docs checked 2026-12-14); domain lists a user supplies were not counted.
 
@@ -104,7 +104,7 @@ It measures retrieval coverage for research questions. It does not measure answe
 
 **Vendor accounts:**
 - Exa, Valyu, Parallel, Linkup and Perplexity: credits given by the vendor.
-- Firecrawl: added to RQA-99 at Firecrawl's request (2026-12-13), on a free plan with credits Firecrawl provided.
+- Firecrawl: added to the previous study at Firecrawl's request (2026-12-13), on a free plan with credits Firecrawl provided.
 - Keenable: its free monthly quota.
 - Serper, the page fetcher and not a vendor under test: its free quota, topped up by the owner.
 

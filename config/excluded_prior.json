@@ -64,8 +64,8 @@
    "174539439257982196-s7"
   ]
  },
- "rqa99": {
-  "source": "RQA-99 config/questions.json (main 100 incl. the dropped one, pilot 8) at commit 25e427e",
+ "previous": {
+  "source": "the previous study's question draw (main 100 incl. the one it dropped, pilot 8)",
   "n": 108,
   "ids": [
    "174539434801873399-s2",

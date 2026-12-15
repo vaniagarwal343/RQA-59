@@ -66,7 +66,7 @@ def test_real_draw_never_reuses_earlier_questions():
     from rqa59.data import CONFIG, load_test
     seed = json.loads((CONFIG / "seed.json").read_text())["seed"]
     prior = json.loads((CONFIG / "excluded_prior.json").read_text())
-    excluded = set(prior["rqa50"]["ids"]) | set(prior["rqa99"]["ids"])
+    excluded = set(prior["rqa50"]["ids"]) | set(prior["previous"]["ids"])
     assert len(excluded) == 58 + 108
     p = draw.plan(load_test(), seed, exclude=excluded)
     assert not excluded & {i for o in p["orders"].values() for i in o}

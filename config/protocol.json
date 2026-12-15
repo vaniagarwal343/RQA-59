@@ -1,5 +1,5 @@
 {
- "_doc": "Every design decision taken before the freeze, in order. D01-D30 are RQA-50's and D31-D41 RQA-99's (named RQA-100 at the time); they carry over unchanged unless a later entry says otherwise (commits they cite are those studies' repositories). D42 on are RQA-60's. decided_by: user = the study owner chose it when asked; implementation = an engineering detail with no expected effect on scores. After the freeze, changes go in AMENDMENTS.md instead.",
+ "_doc": "Every design decision taken before the freeze, in order. D01-D30 are RQA-50's and D31-D41 the previous study's; they carry over unchanged unless a later entry says otherwise (commits they cite are those studies' repositories). D42 on are RQA-60's. decided_by: user = the study owner chose it when asked; implementation = an engineering detail with no expected effect on scores. After the freeze, changes go in AMENDMENTS.md instead.",
  "decisions": [
   {
    "id": "D01",
@@ -217,7 +217,7 @@
    "date": "2026-12-13",
    "decided_by": "user",
    "topic": "study scope",
-   "decision": "RQA-100 reruns RQA-50's method with 100 new main questions and Firecrawl's search endpoint added as a sixth API"
+   "decision": "the previous study reruns RQA-50's method with 100 new main questions and Firecrawl's search endpoint added as a sixth API"
   },
   {
    "id": "D32",
@@ -266,7 +266,7 @@
    "date": "2026-12-13",
    "decided_by": "implementation",
    "topic": "main-run question order",
-   "decision": "D29's seeded shuffled order applies to RQA-100's 100 main questions"
+   "decision": "D29's seeded shuffled order applies to the previous study's 100 main questions"
   },
   {
    "id": "D39",
@@ -294,7 +294,7 @@
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "study scope",
-   "decision": "RQA-60 reruns RQA-99's method on 60 new main questions (plus 8 pilot) with every arm's settings recorded: RQA-99 ran Exa and Valyu with research filters and Firecrawl without its own, so its configs were not like-for-like"
+   "decision": "RQA-60 reruns the previous study's method on 60 new main questions (plus 8 pilot) with every arm's settings recorded: the previous study ran Exa and Valyu with research filters and Firecrawl without its own, so its configs were not like-for-like"
   },
   {
    "id": "D43",
@@ -355,7 +355,7 @@
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "Firecrawl response",
-   "decision": "only data.web is read in both Firecrawl arms, as in RQA-99; Search Enrichment's data.additionalResults, if returned, is ignored",
+   "decision": "only data.web is read in both Firecrawl arms, as in the previous study; Search Enrichment's data.additionalResults, if returned, is ignored",
    "note": "proposed by the assistant, approved by the owner 2026-12-14"
   },
   {
@@ -370,7 +370,7 @@
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "question exclusions",
-   "decision": "RQA-50's 58 and RQA-99's 108 drawn questions (config/excluded_prior.json) are removed from each domain's order before the walk; RQA-50's seed 20261211 is kept (D32), so the draw continues past both. D39's skipped question stays skipped"
+   "decision": "RQA-50's 58 and the previous study's 108 drawn questions (config/excluded_prior.json) are removed from each domain's order before the walk; RQA-50's seed 20261211 is kept (D32), so the draw continues past both. D39's skipped question stays skipped"
   },
   {
    "id": "D53",
@@ -384,21 +384,21 @@
    "date": "2026-12-14",
    "decided_by": "implementation",
    "topic": "fresh caches",
-   "decision": "RQA-99's page-fetch and judgment caches are not reused: every page is fetched and judged afresh. Tag and OpenAlex caches are reused (same tagger prompt and model; OpenAlex metadata)"
+   "decision": "the previous study's page-fetch and judgment caches are not reused: every page is fetched and judged afresh. Tag and OpenAlex caches are reused (same tagger prompt and model; OpenAlex metadata)"
   },
   {
    "id": "D55",
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "checkpoints",
-   "decision": "the pilot (8 questions), STOP 2 (owner's approval of settings after the pilot, blind to per-arm scores) and STOP 3 (pause after the main run's first 10 questions) are kept; D41's waiver applied to RQA-99 only"
+   "decision": "the pilot (8 questions), STOP 2 (owner's approval of settings after the pilot, blind to per-arm scores) and STOP 3 (pause after the main run's first 10 questions) are kept; D41's waiver applied to the previous study only"
   },
   {
    "id": "D56",
    "date": "2026-12-14",
    "decided_by": "user",
    "topic": "credits",
-   "decision": "Serper and Firecrawl were topped up before the draw; every vendor's balance is checked before the pilot and the main run, and score_run refuses to score while any fetch failed for lack of credits (RQA-99 amendment 3, kept)"
+   "decision": "Serper and Firecrawl were topped up before the draw; every vendor's balance is checked before the pilot and the main run, and score_run refuses to score while any fetch failed for lack of credits (the previous study amendment 3, kept)"
   },
   {
    "id": "D57",
