@@ -1,4 +1,4 @@
-from rqa60 import draw
+from rqa59 import draw
 
 
 def _records(counts: dict[str, int]) -> list[dict]:
@@ -63,7 +63,7 @@ def test_exclusion_removes_ids_and_keeps_the_rest_of_the_order():
 
 def test_real_draw_never_reuses_earlier_questions():
     import json
-    from rqa60.data import CONFIG, load_test
+    from rqa59.data import CONFIG, load_test
     seed = json.loads((CONFIG / "seed.json").read_text())["seed"]
     prior = json.loads((CONFIG / "excluded_prior.json").read_text())
     excluded = set(prior["rqa50"]["ids"]) | set(prior["rqa99"]["ids"])

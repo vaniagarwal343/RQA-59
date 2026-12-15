@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from rqa60 import claude_cli as cc
+from rqa59 import claude_cli as cc
 
 M = cc.MODEL
 

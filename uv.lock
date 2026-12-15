@@ -147,7 +147,7 @@ wheels = [
 ]
 
 [[package]]
-name = "rqa60"
+name = "rqa59"
 version = "0.0.0"
 source = { editable = "." }
 dependencies = [

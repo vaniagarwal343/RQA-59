@@ -8,8 +8,8 @@ import random
 import statistics
 from collections import Counter, defaultdict
 
-from rqa60 import blocklist, clients, pipeline
-from rqa60.data import CONFIG, load_test
+from rqa59 import blocklist, clients, pipeline
+from rqa59.data import CONFIG, load_test
 
 APIS = clients.arms()   # every arm in config/apis.json, in config order
 SEED = json.loads((CONFIG / "seed.json").read_text())["seed"]

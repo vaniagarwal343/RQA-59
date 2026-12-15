@@ -17,8 +17,8 @@ import random
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from rqa60 import judge, pipeline
-from rqa60.data import CONFIG, load_test
+from rqa59 import judge, pipeline
+from rqa59.data import CONFIG, load_test
 
 
 def main() -> int:

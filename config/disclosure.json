@@ -1,5 +1,5 @@
 {
- "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-99); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md; Perplexity's account added for RQA-60 on 2026-12-14.",
+ "_doc": "Facts for the disclosure statement, as given by the study owner on 2026-12-11 (RQA-50) and 2026-12-13 (Firecrawl, RQA-99); the Firecrawl ties check was made on 2026-12-14. The reader-facing statement is in README.md; Perplexity's account added for RQA-59 on 2026-12-14. Perplexity ties check made on 2026-12-15.",
  "vendor_accounts": {
   "exa": "credits given by the vendor",
   "valyu": "credits given by the vendor",
@@ -7,7 +7,7 @@
   "linkup": "credits given by the vendor",
   "keenable": "free monthly quota",
   "firecrawl": "added to RQA-99 at Firecrawl's request (2026-12-13); free plan, with credits Firecrawl provided, topped up 2026-12-14",
-  "serper": "free quota, topped up by the owner (RQA-99 run and again on 2026-12-14 before RQA-60's draw); page fetcher, not a vendor under test",
+  "serper": "free quota, topped up by the owner (RQA-99 run and again on 2026-12-14 before RQA-59's draw); page fetcher, not a vendor under test",
   "perplexity": "credits given by the vendor (owner, 2026-12-14)"
  },
  "judges": {
@@ -27,6 +27,25 @@
     "https://traded.co/vc/deal/firecrawl-raises-75-million-in-series-b-round-led-by-smash-capital/",
     "https://claude.com/connectors/firecrawl",
     "https://www.firecrawl.dev/integrations/openai"
+   ]
+  },
+  "perplexity": {
+   "date": "2026-12-15",
+   "supply": "Perplexity resells Anthropic and OpenAI models: its Agent API lists anthropic/claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5 and OpenAI GPT-6.x/5.x models; its Pro and Max plans include GPT-6.2 Sol, GPT-6.3 Astra, Claude Sonnet 5.5, Claude Opus 5.5 and Claude Fable 5.2 (help center, as of 2026-12-13). A Perplexity spokesperson said its Microsoft Foundry deal (Jan 2026, reported $750M over 3 years) gives access to frontier models from OpenAI and Anthropic. Ruled a supply tie for the disclosure.",
+   "search_api": "POST /search names no model; docs: the response 'is a list of results, not a generated answer' and model/messages are not used",
+   "partnership": "no announced partnership between Perplexity and Anthropic or OpenAI found",
+   "investment": "no investment either way between Perplexity and Anthropic or OpenAI found. Shared investors: Nvidia (Perplexity; Anthropic; OpenAI), SoftBank (Perplexity; OpenAI), Bessemer (Perplexity Series B; Anthropic Series G), Accel (reported lead of Perplexity's May 2025 round; Anthropic Series G). Not a tie under D04",
+   "unverified": "reported earlier access to Anthropic models through AWS Bedrock (Bloomberg, not read)",
+   "sources": [
+    "https://docs.perplexity.ai/docs/agent-api/models",
+    "https://perplexity.ai/help-center/en/articles/10354919-what-advanced-ai-models-are-included-in-my-subscription",
+    "https://docs.perplexity.ai/api-reference/search-post.md",
+    "https://www.pymnts.com/partnerships/2026/perplexity-adds-microsoft-azure-cloud-service-provider/",
+    "https://the-decoder.com/perplexity-signs-750-million-deal-with-microsoft/",
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "https://www.perplexity.ai/hub/blog/perplexity-raises-series-b-funding-round",
+    "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "https://openai.com/index/accelerating-the-next-phase-ai/"
    ]
   }
  },

@@ -7,7 +7,7 @@ import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from rqa60 import pipeline, process
+from rqa59 import pipeline, process
 
 
 def main() -> int:

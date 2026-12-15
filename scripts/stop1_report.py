@@ -7,7 +7,7 @@ import json
 import random
 from collections import Counter
 
-from rqa60.data import CONFIG
+from rqa59.data import CONFIG
 
 
 def main() -> None:

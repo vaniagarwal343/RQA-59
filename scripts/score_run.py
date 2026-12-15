@@ -17,8 +17,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from rqa60 import clients, pipeline, score
-from rqa60.data import CONFIG, ROOT
+from rqa59 import clients, pipeline, score
+from rqa59.data import CONFIG, ROOT
 
 APIS = clients.arms()   # every arm in config/apis.json, in config order
 FLAG_SHARE = 0.60

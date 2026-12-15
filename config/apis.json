@@ -1,5 +1,5 @@
 {
- "_doc": "RQA-60 arms. Each arm is one vendor with one set of settings; a vendor with a built-in research/academic setting runs as two arms, default and with that setting on, otherwise identical. \"{question}\" is replaced by the raw question text; \"{blocklist}\" by the entries this arm accepts (the key is dropped when there are none). Defaults not listed are left to the API. Docs facts checked 2026-12-14 (RQA-99's checks of 2026-12-11/13 kept where unchanged).",
+ "_doc": "RQA-59 arms. Each arm is one vendor with one set of settings; a vendor with a built-in research/academic setting runs as two arms, default and with that setting on, otherwise identical. \"{question}\" is replaced by the raw question text; \"{blocklist}\" by the entries this arm accepts (the key is dropped when there are none). Defaults not listed are left to the API. Docs facts checked 2026-12-14 (RQA-99's checks of 2026-12-11/13 kept where unchanged).",
  "exa": {
   "vendor": "exa",
   "research_setting": null,

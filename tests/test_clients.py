@@ -3,7 +3,7 @@ import json
 import httpx
 import pytest
 
-from rqa60 import blocklist, clients
+from rqa59 import blocklist, clients
 
 APIS = clients.load_apis()
 KEYS = {spec["key_env"]: "test-key" for spec in APIS.values()}
@@ -102,7 +102,7 @@ def test_firecrawl_request_and_results():
 
 
 def test_firecrawl_live_check_shape():
-    from rqa60.data import ROOT
+    from rqa59.data import ROOT
     p = ROOT / "data" / "checks" / "firecrawl-2026-12-13.json"
     if not p.exists():
         pytest.skip("live check file not present")

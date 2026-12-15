@@ -22,9 +22,9 @@ import time
 
 import httpx
 
-from rqa60 import clients
-from rqa60.data import CONFIG, ROOT, load_test
-from rqa60.keys import load_keys
+from rqa59 import clients
+from rqa59.data import CONFIG, ROOT, load_test
+from rqa59.keys import load_keys
 
 APIS = clients.arms()   # every arm in config/apis.json, in config order
 

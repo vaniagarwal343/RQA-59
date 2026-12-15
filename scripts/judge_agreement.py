@@ -21,8 +21,8 @@ import json
 import sys
 from pathlib import Path
 
-from rqa60 import pipeline
-from rqa60.data import ROOT
+from rqa59 import pipeline
+from rqa59.data import ROOT
 
 MAIN = "claude.jsonl"
 SECOND = ("codex.jsonl", "codex-sample.jsonl")
